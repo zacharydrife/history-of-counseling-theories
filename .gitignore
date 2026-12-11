@@ -3,3 +3,7 @@ _output/
 .DS_Store
 .Rhistory
 data/raw/pull.out
+
+/.quarto/
+**/*.quarto_ipynb
+_freeze/

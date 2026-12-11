@@ -37,6 +37,10 @@ for path in sorted(glob.glob(str(LIT / "*.csv"))):
 # Keys the automatic rule gets wrong (dropped diacritics, organizational authors).
 KEY_OVERRIDES = {"10.1002/14651858.cd012955.pub2": "storebo2020psychological",
                  "10.1037/0003-066x.61.4.271": "apa2006evidence"}
+# Fields Crossref leaves out, added when missing.
+FIELD_PATCHES = {"10.1037/0003-066x.61.4.271": {
+    "author": "{APA Presidential Task Force on Evidence-Based Practice}",
+    "title": "Evidence-based practice in psychology"}}
 
 entries, keys, used = [], [], {}
 for low, doi in sorted(dois.items()):
@@ -57,6 +61,9 @@ for low, doi in sorted(dois.items()):
     n = used.get(key, 0); used[key] = n + 1
     if n: key += chr(ord("a") + n)
     bib = re.sub(r"^@(\w+)\{[^,]*,", lambda mm: f"@{mm.group(1)}{{{key},", bib, count=1)
+    for field, value in FIELD_PATCHES.get(low, {}).items():
+        if not re.search(rf"\b{field}\s*=", bib):
+            bib = bib.replace(f"{{{key},", f"{{{key}, {field}={{{value}}},", 1)
     entries.append(bib)
     keys.append((doi, key))
     time.sleep(0.3)
