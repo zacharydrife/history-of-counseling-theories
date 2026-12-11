@@ -16,3 +16,15 @@ keywords:
   - evidence-based practice
   - PubMed
   - ClinicalTrials.gov
+preferred-citation:
+  type: report
+  title: "History of Counseling Theories: Roots, Reach, and Current Evidence"
+  notes: "Working paper"
+  authors:
+    - family-names: Rife
+      given-names: Zachary D.
+      orcid: "https://orcid.org/0009-0002-1156-7064"
+  year: 2026
+  url: "https://github.com/zacharydrife/history-of-counseling-theories"
+  repository-code: "https://github.com/zacharydrife/history-of-counseling-theories"
+  license: CC-BY-4.0

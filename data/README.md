@@ -9,7 +9,7 @@ One row per theory: an ID (`slug`), the display name, its family, and the exact 
 
 ## `raw/`
 
-Written by `analysis/pull_counts.R` from public APIs (PubMed E-utilities and the ClinicalTrials.gov API v2). Counts depend on the day they are pulled; `pull_log.csv` records when. A record can match more than one theory, so counts overlap and should not be summed across theories.
+Written by `analysis/pull_counts.R` from public APIs: PubMed E-utilities (National Library of Medicine, n.d.-b) and the ClinicalTrials.gov API v2 (National Library of Medicine, n.d.-a). Counts depend on the day they are pulled; `pull_log.csv` records when. A record can match more than one theory, so counts overlap and should not be summed across theories.
 
 | File | Contents |
 | :-- | :-- |
@@ -31,3 +31,11 @@ Statistics from published research, each checked against its source. Every row i
 | `context.csv` | Practitioner orientation surveys, common-factors findings, and evidence-based practice milestones (`id` column is cited by the paper) |
 | `headline.csv` | Which effect is reported for each theory, how its sign is handled, and why |
 | `citation_keys.csv`, `references_manual.bib` | Inputs to `references.bib` (built by `analysis/build_references.py`) |
+
+## References
+
+Retrieval dates are the pull recorded in `raw/pull_log.csv` (2026-12-11 04:32 UTC). Sources of the literature tables are listed in the [main README](../README.md#references).
+
+National Library of Medicine. (n.d.-a). *ClinicalTrials.gov*. Retrieved December 11, 2026, from https://clinicaltrials.gov/
+
+National Library of Medicine. (n.d.-b). *PubMed*. Retrieved December 11, 2026, from https://pubmed.ncbi.nlm.nih.gov/
