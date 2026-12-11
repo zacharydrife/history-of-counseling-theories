@@ -1,0 +1,1597 @@
+slug,theory,family,year,records,rcts,all_records,per_100k
+act,Acceptance and commitment therapy,Third wave,1950,0,0,85773,0
+act,Acceptance and commitment therapy,Third wave,1951,0,0,103833,0
+act,Acceptance and commitment therapy,Third wave,1952,0,0,108168,0
+act,Acceptance and commitment therapy,Third wave,1953,0,0,108934,0
+act,Acceptance and commitment therapy,Third wave,1954,0,0,105941,0
+act,Acceptance and commitment therapy,Third wave,1955,0,0,108559,0
+act,Acceptance and commitment therapy,Third wave,1956,0,0,107014,0
+act,Acceptance and commitment therapy,Third wave,1957,0,0,111522,0
+act,Acceptance and commitment therapy,Third wave,1958,0,0,109468,0
+act,Acceptance and commitment therapy,Third wave,1959,0,0,109994,0
+act,Acceptance and commitment therapy,Third wave,1960,0,0,112216,0
+act,Acceptance and commitment therapy,Third wave,1961,0,0,120174,0
+act,Acceptance and commitment therapy,Third wave,1962,0,0,125686,0
+act,Acceptance and commitment therapy,Third wave,1963,0,0,141537,0
+act,Acceptance and commitment therapy,Third wave,1964,0,0,162108,0
+act,Acceptance and commitment therapy,Third wave,1965,0,0,176729,0
+act,Acceptance and commitment therapy,Third wave,1966,0,0,180185,0
+act,Acceptance and commitment therapy,Third wave,1967,0,0,192073,0
+act,Acceptance and commitment therapy,Third wave,1968,0,0,208155,0
+act,Acceptance and commitment therapy,Third wave,1969,0,0,215364,0
+act,Acceptance and commitment therapy,Third wave,1970,0,0,219425,0
+act,Acceptance and commitment therapy,Third wave,1971,0,0,223658,0
+act,Acceptance and commitment therapy,Third wave,1972,0,0,227949,0
+act,Acceptance and commitment therapy,Third wave,1973,0,0,231157,0
+act,Acceptance and commitment therapy,Third wave,1974,0,0,235122,0
+act,Acceptance and commitment therapy,Third wave,1975,0,0,249242,0
+act,Acceptance and commitment therapy,Third wave,1976,0,0,255030,0
+act,Acceptance and commitment therapy,Third wave,1977,0,0,262234,0
+act,Acceptance and commitment therapy,Third wave,1978,0,0,272609,0
+act,Acceptance and commitment therapy,Third wave,1979,0,0,282189,0
+act,Acceptance and commitment therapy,Third wave,1980,0,0,280699,0
+act,Acceptance and commitment therapy,Third wave,1981,0,0,283695,0
+act,Acceptance and commitment therapy,Third wave,1982,0,0,295825,0
+act,Acceptance and commitment therapy,Third wave,1983,0,0,309585,0
+act,Acceptance and commitment therapy,Third wave,1984,0,0,318317,0
+act,Acceptance and commitment therapy,Third wave,1985,0,0,335442,0
+act,Acceptance and commitment therapy,Third wave,1986,0,0,349819,0
+act,Acceptance and commitment therapy,Third wave,1987,0,0,368059,0
+act,Acceptance and commitment therapy,Third wave,1988,0,0,387105,0
+act,Acceptance and commitment therapy,Third wave,1989,0,0,402906,0
+act,Acceptance and commitment therapy,Third wave,1990,0,0,410999,0
+act,Acceptance and commitment therapy,Third wave,1991,0,0,413322,0
+act,Acceptance and commitment therapy,Third wave,1992,0,0,418129,0
+act,Acceptance and commitment therapy,Third wave,1993,0,0,427793,0
+act,Acceptance and commitment therapy,Third wave,1994,1,0,439242,0.23
+act,Acceptance and commitment therapy,Third wave,1995,1,0,449343,0.22
+act,Acceptance and commitment therapy,Third wave,1996,0,0,458817,0
+act,Acceptance and commitment therapy,Third wave,1997,0,0,456896,0
+act,Acceptance and commitment therapy,Third wave,1998,0,0,474778,0
+act,Acceptance and commitment therapy,Third wave,1999,0,0,493927,0
+act,Acceptance and commitment therapy,Third wave,2000,1,1,532638,0.19
+act,Acceptance and commitment therapy,Third wave,2001,1,0,547644,0.18
+act,Acceptance and commitment therapy,Third wave,2002,1,1,565486,0.18
+act,Acceptance and commitment therapy,Third wave,2003,0,0,594602,0
+act,Acceptance and commitment therapy,Third wave,2004,1,0,639792,0.16
+act,Acceptance and commitment therapy,Third wave,2005,3,1,700541,0.43
+act,Acceptance and commitment therapy,Third wave,2006,10,3,750416,1.33
+act,Acceptance and commitment therapy,Third wave,2007,16,4,786776,2.03
+act,Acceptance and commitment therapy,Third wave,2008,15,4,837237,1.79
+act,Acceptance and commitment therapy,Third wave,2009,18,4,877684,2.05
+act,Acceptance and commitment therapy,Third wave,2010,23,11,942305,2.44
+act,Acceptance and commitment therapy,Third wave,2011,50,15,1020838,4.9
+act,Acceptance and commitment therapy,Third wave,2012,40,20,1090492,3.67
+act,Acceptance and commitment therapy,Third wave,2013,77,22,1150069,6.7
+act,Acceptance and commitment therapy,Third wave,2014,90,31,1205837,7.46
+act,Acceptance and commitment therapy,Third wave,2015,134,33,1258050,10.65
+act,Acceptance and commitment therapy,Third wave,2016,118,33,1285487,9.18
+act,Acceptance and commitment therapy,Third wave,2017,117,32,1304350,8.97
+act,Acceptance and commitment therapy,Third wave,2018,159,38,1351689,11.76
+act,Acceptance and commitment therapy,Third wave,2019,174,39,1419021,12.26
+act,Acceptance and commitment therapy,Third wave,2020,246,50,1641189,14.99
+act,Acceptance and commitment therapy,Third wave,2021,295,59,1787623,16.5
+act,Acceptance and commitment therapy,Third wave,2022,337,65,1783735,18.89
+act,Acceptance and commitment therapy,Third wave,2023,314,54,1697467,18.5
+act,Acceptance and commitment therapy,Third wave,2024,331,60,1740314,19.02
+act,Acceptance and commitment therapy,Third wave,2025,461,96,1882704,24.49
+adlerian,Adlerian therapy,Psychodynamic,1950,1,0,85773,1.17
+adlerian,Adlerian therapy,Psychodynamic,1951,3,0,103833,2.89
+adlerian,Adlerian therapy,Psychodynamic,1952,1,0,108168,0.92
+adlerian,Adlerian therapy,Psychodynamic,1953,2,0,108934,1.84
+adlerian,Adlerian therapy,Psychodynamic,1954,1,0,105941,0.94
+adlerian,Adlerian therapy,Psychodynamic,1955,0,0,108559,0
+adlerian,Adlerian therapy,Psychodynamic,1956,1,0,107014,0.93
+adlerian,Adlerian therapy,Psychodynamic,1957,0,0,111522,0
+adlerian,Adlerian therapy,Psychodynamic,1958,1,0,109468,0.91
+adlerian,Adlerian therapy,Psychodynamic,1959,0,0,109994,0
+adlerian,Adlerian therapy,Psychodynamic,1960,0,0,112216,0
+adlerian,Adlerian therapy,Psychodynamic,1961,0,0,120174,0
+adlerian,Adlerian therapy,Psychodynamic,1962,2,0,125686,1.59
+adlerian,Adlerian therapy,Psychodynamic,1963,0,0,141537,0
+adlerian,Adlerian therapy,Psychodynamic,1964,0,0,162108,0
+adlerian,Adlerian therapy,Psychodynamic,1965,2,0,176729,1.13
+adlerian,Adlerian therapy,Psychodynamic,1966,4,0,180185,2.22
+adlerian,Adlerian therapy,Psychodynamic,1967,2,0,192073,1.04
+adlerian,Adlerian therapy,Psychodynamic,1968,3,0,208155,1.44
+adlerian,Adlerian therapy,Psychodynamic,1969,1,0,215364,0.46
+adlerian,Adlerian therapy,Psychodynamic,1970,2,0,219425,0.91
+adlerian,Adlerian therapy,Psychodynamic,1971,6,0,223658,2.68
+adlerian,Adlerian therapy,Psychodynamic,1972,7,0,227949,3.07
+adlerian,Adlerian therapy,Psychodynamic,1973,6,0,231157,2.6
+adlerian,Adlerian therapy,Psychodynamic,1974,1,0,235122,0.43
+adlerian,Adlerian therapy,Psychodynamic,1975,6,0,249242,2.41
+adlerian,Adlerian therapy,Psychodynamic,1976,6,0,255030,2.35
+adlerian,Adlerian therapy,Psychodynamic,1977,3,0,262234,1.14
+adlerian,Adlerian therapy,Psychodynamic,1978,1,0,272609,0.37
+adlerian,Adlerian therapy,Psychodynamic,1979,5,0,282189,1.77
+adlerian,Adlerian therapy,Psychodynamic,1980,1,0,280699,0.36
+adlerian,Adlerian therapy,Psychodynamic,1981,2,0,283695,0.7
+adlerian,Adlerian therapy,Psychodynamic,1982,3,0,295825,1.01
+adlerian,Adlerian therapy,Psychodynamic,1983,1,0,309585,0.32
+adlerian,Adlerian therapy,Psychodynamic,1984,0,0,318317,0
+adlerian,Adlerian therapy,Psychodynamic,1985,1,0,335442,0.3
+adlerian,Adlerian therapy,Psychodynamic,1986,0,0,349819,0
+adlerian,Adlerian therapy,Psychodynamic,1987,0,0,368059,0
+adlerian,Adlerian therapy,Psychodynamic,1988,3,0,387105,0.77
+adlerian,Adlerian therapy,Psychodynamic,1989,2,0,402906,0.5
+adlerian,Adlerian therapy,Psychodynamic,1990,0,0,410999,0
+adlerian,Adlerian therapy,Psychodynamic,1991,1,0,413322,0.24
+adlerian,Adlerian therapy,Psychodynamic,1992,2,0,418129,0.48
+adlerian,Adlerian therapy,Psychodynamic,1993,0,0,427793,0
+adlerian,Adlerian therapy,Psychodynamic,1994,2,0,439242,0.46
+adlerian,Adlerian therapy,Psychodynamic,1995,2,0,449343,0.45
+adlerian,Adlerian therapy,Psychodynamic,1996,2,0,458817,0.44
+adlerian,Adlerian therapy,Psychodynamic,1997,1,0,456896,0.22
+adlerian,Adlerian therapy,Psychodynamic,1998,1,0,474778,0.21
+adlerian,Adlerian therapy,Psychodynamic,1999,0,0,493927,0
+adlerian,Adlerian therapy,Psychodynamic,2000,3,0,532638,0.56
+adlerian,Adlerian therapy,Psychodynamic,2001,0,0,547644,0
+adlerian,Adlerian therapy,Psychodynamic,2002,1,0,565486,0.18
+adlerian,Adlerian therapy,Psychodynamic,2003,0,0,594602,0
+adlerian,Adlerian therapy,Psychodynamic,2004,0,0,639792,0
+adlerian,Adlerian therapy,Psychodynamic,2005,2,0,700541,0.29
+adlerian,Adlerian therapy,Psychodynamic,2006,0,0,750416,0
+adlerian,Adlerian therapy,Psychodynamic,2007,2,0,786776,0.25
+adlerian,Adlerian therapy,Psychodynamic,2008,1,0,837237,0.12
+adlerian,Adlerian therapy,Psychodynamic,2009,1,0,877684,0.11
+adlerian,Adlerian therapy,Psychodynamic,2010,1,0,942305,0.11
+adlerian,Adlerian therapy,Psychodynamic,2011,1,1,1020838,0.1
+adlerian,Adlerian therapy,Psychodynamic,2012,1,0,1090492,0.09
+adlerian,Adlerian therapy,Psychodynamic,2013,4,0,1150069,0.35
+adlerian,Adlerian therapy,Psychodynamic,2014,3,0,1205837,0.25
+adlerian,Adlerian therapy,Psychodynamic,2015,1,0,1258050,0.08
+adlerian,Adlerian therapy,Psychodynamic,2016,0,0,1285487,0
+adlerian,Adlerian therapy,Psychodynamic,2017,0,0,1304350,0
+adlerian,Adlerian therapy,Psychodynamic,2018,1,0,1351689,0.07
+adlerian,Adlerian therapy,Psychodynamic,2019,1,0,1419021,0.07
+adlerian,Adlerian therapy,Psychodynamic,2020,1,0,1641189,0.06
+adlerian,Adlerian therapy,Psychodynamic,2021,2,1,1787623,0.11
+adlerian,Adlerian therapy,Psychodynamic,2022,2,0,1783735,0.11
+adlerian,Adlerian therapy,Psychodynamic,2023,5,0,1697467,0.29
+adlerian,Adlerian therapy,Psychodynamic,2024,2,0,1740314,0.11
+adlerian,Adlerian therapy,Psychodynamic,2025,3,0,1882704,0.16
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1950,0,0,85773,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1951,0,0,103833,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1952,0,0,108168,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1953,0,0,108934,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1954,0,0,105941,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1955,0,0,108559,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1956,0,0,107014,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1957,1,0,111522,0.9
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1958,0,0,109468,0
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1959,2,0,109994,1.82
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1960,1,0,112216,0.89
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1961,5,0,120174,4.16
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1962,3,0,125686,2.39
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1963,22,0,141537,15.54
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1964,25,0,162108,15.42
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1965,45,1,176729,25.46
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1966,28,0,180185,15.54
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1967,24,0,192073,12.5
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1968,28,2,208155,13.45
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1969,52,6,215364,24.15
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1970,47,4,219425,21.42
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1971,49,6,223658,21.91
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1972,47,7,227949,20.62
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1973,86,6,231157,37.2
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1974,34,1,235122,14.46
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1975,70,2,249242,28.09
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1976,82,2,255030,32.15
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1977,73,1,262234,27.84
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1978,79,4,272609,28.98
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1979,63,4,282189,22.33
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1980,65,3,280699,23.16
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1981,77,5,283695,27.14
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1982,58,4,295825,19.61
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1983,66,3,309585,21.32
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1984,58,3,318317,18.22
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1985,70,3,335442,20.87
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1986,75,7,349819,21.44
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1987,46,2,368059,12.5
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1988,71,4,387105,18.34
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1989,60,3,402906,14.89
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1990,67,2,410999,16.3
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1991,64,7,413322,15.48
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1992,70,3,418129,16.74
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1993,79,8,427793,18.47
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1994,72,6,439242,16.39
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1995,69,4,449343,15.36
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1996,79,7,458817,17.22
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1997,87,6,456896,19.04
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1998,79,13,474778,16.64
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,1999,78,6,493927,15.79
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2000,74,11,532638,13.89
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2001,88,12,547644,16.07
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2002,88,10,565486,15.56
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2003,96,8,594602,16.15
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2004,82,8,639792,12.82
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2005,115,8,700541,16.42
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2006,136,23,750416,18.12
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2007,155,32,786776,19.7
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2008,125,21,837237,14.93
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2009,138,17,877684,15.72
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2010,196,33,942305,20.8
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2011,214,38,1020838,20.96
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2012,245,40,1090492,22.47
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2013,268,54,1150069,23.3
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2014,283,57,1205837,23.47
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2015,303,80,1258050,24.08
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2016,347,72,1285487,26.99
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2017,350,76,1304350,26.83
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2018,375,79,1351689,27.74
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2019,399,86,1419021,28.12
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2020,455,89,1641189,27.72
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2021,479,100,1787623,26.8
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2022,478,97,1783735,26.8
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2023,496,82,1697467,29.22
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2024,522,96,1740314,29.99
+behavior,Behavior therapy (exposure and behavioral activation),Behavioral,2025,556,112,1882704,29.53
+bowen,Bowen family systems therapy,Family systems,1950,0,0,85773,0
+bowen,Bowen family systems therapy,Family systems,1951,0,0,103833,0
+bowen,Bowen family systems therapy,Family systems,1952,0,0,108168,0
+bowen,Bowen family systems therapy,Family systems,1953,0,0,108934,0
+bowen,Bowen family systems therapy,Family systems,1954,0,0,105941,0
+bowen,Bowen family systems therapy,Family systems,1955,0,0,108559,0
+bowen,Bowen family systems therapy,Family systems,1956,0,0,107014,0
+bowen,Bowen family systems therapy,Family systems,1957,0,0,111522,0
+bowen,Bowen family systems therapy,Family systems,1958,0,0,109468,0
+bowen,Bowen family systems therapy,Family systems,1959,0,0,109994,0
+bowen,Bowen family systems therapy,Family systems,1960,0,0,112216,0
+bowen,Bowen family systems therapy,Family systems,1961,0,0,120174,0
+bowen,Bowen family systems therapy,Family systems,1962,0,0,125686,0
+bowen,Bowen family systems therapy,Family systems,1963,0,0,141537,0
+bowen,Bowen family systems therapy,Family systems,1964,0,0,162108,0
+bowen,Bowen family systems therapy,Family systems,1965,0,0,176729,0
+bowen,Bowen family systems therapy,Family systems,1966,0,0,180185,0
+bowen,Bowen family systems therapy,Family systems,1967,0,0,192073,0
+bowen,Bowen family systems therapy,Family systems,1968,0,0,208155,0
+bowen,Bowen family systems therapy,Family systems,1969,0,0,215364,0
+bowen,Bowen family systems therapy,Family systems,1970,0,0,219425,0
+bowen,Bowen family systems therapy,Family systems,1971,0,0,223658,0
+bowen,Bowen family systems therapy,Family systems,1972,0,0,227949,0
+bowen,Bowen family systems therapy,Family systems,1973,0,0,231157,0
+bowen,Bowen family systems therapy,Family systems,1974,0,0,235122,0
+bowen,Bowen family systems therapy,Family systems,1975,0,0,249242,0
+bowen,Bowen family systems therapy,Family systems,1976,1,0,255030,0.39
+bowen,Bowen family systems therapy,Family systems,1977,0,0,262234,0
+bowen,Bowen family systems therapy,Family systems,1978,0,0,272609,0
+bowen,Bowen family systems therapy,Family systems,1979,0,0,282189,0
+bowen,Bowen family systems therapy,Family systems,1980,0,0,280699,0
+bowen,Bowen family systems therapy,Family systems,1981,2,0,283695,0.7
+bowen,Bowen family systems therapy,Family systems,1982,1,0,295825,0.34
+bowen,Bowen family systems therapy,Family systems,1983,1,0,309585,0.32
+bowen,Bowen family systems therapy,Family systems,1984,0,0,318317,0
+bowen,Bowen family systems therapy,Family systems,1985,0,0,335442,0
+bowen,Bowen family systems therapy,Family systems,1986,3,0,349819,0.86
+bowen,Bowen family systems therapy,Family systems,1987,2,0,368059,0.54
+bowen,Bowen family systems therapy,Family systems,1988,1,0,387105,0.26
+bowen,Bowen family systems therapy,Family systems,1989,2,0,402906,0.5
+bowen,Bowen family systems therapy,Family systems,1990,2,0,410999,0.49
+bowen,Bowen family systems therapy,Family systems,1991,0,0,413322,0
+bowen,Bowen family systems therapy,Family systems,1992,3,0,418129,0.72
+bowen,Bowen family systems therapy,Family systems,1993,2,0,427793,0.47
+bowen,Bowen family systems therapy,Family systems,1994,2,0,439242,0.46
+bowen,Bowen family systems therapy,Family systems,1995,2,0,449343,0.45
+bowen,Bowen family systems therapy,Family systems,1996,2,0,458817,0.44
+bowen,Bowen family systems therapy,Family systems,1997,0,0,456896,0
+bowen,Bowen family systems therapy,Family systems,1998,2,0,474778,0.42
+bowen,Bowen family systems therapy,Family systems,1999,1,0,493927,0.2
+bowen,Bowen family systems therapy,Family systems,2000,0,0,532638,0
+bowen,Bowen family systems therapy,Family systems,2001,1,0,547644,0.18
+bowen,Bowen family systems therapy,Family systems,2002,2,0,565486,0.35
+bowen,Bowen family systems therapy,Family systems,2003,2,0,594602,0.34
+bowen,Bowen family systems therapy,Family systems,2004,2,0,639792,0.31
+bowen,Bowen family systems therapy,Family systems,2005,2,0,700541,0.29
+bowen,Bowen family systems therapy,Family systems,2006,3,0,750416,0.4
+bowen,Bowen family systems therapy,Family systems,2007,1,0,786776,0.13
+bowen,Bowen family systems therapy,Family systems,2008,0,0,837237,0
+bowen,Bowen family systems therapy,Family systems,2009,3,0,877684,0.34
+bowen,Bowen family systems therapy,Family systems,2010,1,0,942305,0.11
+bowen,Bowen family systems therapy,Family systems,2011,0,0,1020838,0
+bowen,Bowen family systems therapy,Family systems,2012,2,0,1090492,0.18
+bowen,Bowen family systems therapy,Family systems,2013,2,0,1150069,0.17
+bowen,Bowen family systems therapy,Family systems,2014,3,0,1205837,0.25
+bowen,Bowen family systems therapy,Family systems,2015,3,0,1258050,0.24
+bowen,Bowen family systems therapy,Family systems,2016,6,1,1285487,0.47
+bowen,Bowen family systems therapy,Family systems,2017,4,1,1304350,0.31
+bowen,Bowen family systems therapy,Family systems,2018,5,0,1351689,0.37
+bowen,Bowen family systems therapy,Family systems,2019,5,0,1419021,0.35
+bowen,Bowen family systems therapy,Family systems,2020,3,0,1641189,0.18
+bowen,Bowen family systems therapy,Family systems,2021,6,0,1787623,0.34
+bowen,Bowen family systems therapy,Family systems,2022,7,0,1783735,0.39
+bowen,Bowen family systems therapy,Family systems,2023,9,0,1697467,0.53
+bowen,Bowen family systems therapy,Family systems,2024,5,0,1740314,0.29
+bowen,Bowen family systems therapy,Family systems,2025,12,0,1882704,0.64
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1950,0,0,85773,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1951,0,0,103833,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1952,0,0,108168,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1953,0,0,108934,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1954,0,0,105941,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1955,0,0,108559,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1956,0,0,107014,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1957,0,0,111522,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1958,0,0,109468,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1959,0,0,109994,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1960,0,0,112216,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1961,0,0,120174,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1962,0,0,125686,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1963,0,0,141537,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1964,0,0,162108,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1965,0,0,176729,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1966,0,0,180185,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1967,0,0,192073,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1968,0,0,208155,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1969,0,0,215364,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1970,1,0,219425,0.46
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1971,0,0,223658,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1972,0,0,227949,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1973,0,0,231157,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1974,0,0,235122,0
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1975,3,0,249242,1.2
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1976,4,0,255030,1.57
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1977,7,3,262234,2.67
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1978,5,0,272609,1.83
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1979,15,1,282189,5.32
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1980,30,2,280699,10.69
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1981,26,1,283695,9.16
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1982,31,4,295825,10.48
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1983,40,7,309585,12.92
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1984,53,13,318317,16.65
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1985,55,7,335442,16.4
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1986,55,6,349819,15.72
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1987,61,7,368059,16.57
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1988,71,4,387105,18.34
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1989,111,19,402906,27.55
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1990,122,21,410999,29.68
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1991,129,29,413322,31.21
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1992,169,22,418129,40.42
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1993,181,46,427793,42.31
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1994,213,45,439242,48.49
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1995,228,62,449343,50.74
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1996,273,52,458817,59.5
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1997,306,66,456896,66.97
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1998,351,81,474778,73.93
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,1999,375,75,493927,75.92
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2000,396,87,532638,74.35
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2001,530,97,547644,96.78
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2002,541,106,565486,95.67
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2003,671,145,594602,112.85
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2004,732,163,639792,114.41
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2005,839,197,700541,119.76
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2006,1024,217,750416,136.46
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2007,1146,266,786776,145.66
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2008,1172,243,837237,139.98
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2009,1326,267,877684,151.08
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2010,1417,341,942305,150.38
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2011,1692,437,1020838,165.75
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2012,1846,472,1090492,169.28
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2013,2225,573,1150069,193.47
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2014,2308,550,1205837,191.4
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2015,2505,592,1258050,199.12
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2016,2697,587,1285487,209.8
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2017,2719,568,1304350,208.46
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2018,2784,502,1351689,205.96
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2019,2991,551,1419021,210.78
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2020,3277,558,1641189,199.67
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2021,3634,549,1787623,203.29
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2022,3701,576,1783735,207.49
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2023,3689,573,1697467,217.32
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2024,3663,531,1740314,210.48
+cbt,Cognitive behavioral therapy (incl. cognitive therapy),Cognitive-behavioral,2025,4475,655,1882704,237.69
+dbt,Dialectical behavior therapy,Third wave,1950,0,0,85773,0
+dbt,Dialectical behavior therapy,Third wave,1951,0,0,103833,0
+dbt,Dialectical behavior therapy,Third wave,1952,0,0,108168,0
+dbt,Dialectical behavior therapy,Third wave,1953,0,0,108934,0
+dbt,Dialectical behavior therapy,Third wave,1954,0,0,105941,0
+dbt,Dialectical behavior therapy,Third wave,1955,0,0,108559,0
+dbt,Dialectical behavior therapy,Third wave,1956,0,0,107014,0
+dbt,Dialectical behavior therapy,Third wave,1957,0,0,111522,0
+dbt,Dialectical behavior therapy,Third wave,1958,0,0,109468,0
+dbt,Dialectical behavior therapy,Third wave,1959,0,0,109994,0
+dbt,Dialectical behavior therapy,Third wave,1960,0,0,112216,0
+dbt,Dialectical behavior therapy,Third wave,1961,0,0,120174,0
+dbt,Dialectical behavior therapy,Third wave,1962,0,0,125686,0
+dbt,Dialectical behavior therapy,Third wave,1963,0,0,141537,0
+dbt,Dialectical behavior therapy,Third wave,1964,0,0,162108,0
+dbt,Dialectical behavior therapy,Third wave,1965,0,0,176729,0
+dbt,Dialectical behavior therapy,Third wave,1966,0,0,180185,0
+dbt,Dialectical behavior therapy,Third wave,1967,0,0,192073,0
+dbt,Dialectical behavior therapy,Third wave,1968,0,0,208155,0
+dbt,Dialectical behavior therapy,Third wave,1969,0,0,215364,0
+dbt,Dialectical behavior therapy,Third wave,1970,0,0,219425,0
+dbt,Dialectical behavior therapy,Third wave,1971,0,0,223658,0
+dbt,Dialectical behavior therapy,Third wave,1972,0,0,227949,0
+dbt,Dialectical behavior therapy,Third wave,1973,0,0,231157,0
+dbt,Dialectical behavior therapy,Third wave,1974,0,0,235122,0
+dbt,Dialectical behavior therapy,Third wave,1975,0,0,249242,0
+dbt,Dialectical behavior therapy,Third wave,1976,0,0,255030,0
+dbt,Dialectical behavior therapy,Third wave,1977,0,0,262234,0
+dbt,Dialectical behavior therapy,Third wave,1978,0,0,272609,0
+dbt,Dialectical behavior therapy,Third wave,1979,0,0,282189,0
+dbt,Dialectical behavior therapy,Third wave,1980,0,0,280699,0
+dbt,Dialectical behavior therapy,Third wave,1981,0,0,283695,0
+dbt,Dialectical behavior therapy,Third wave,1982,0,0,295825,0
+dbt,Dialectical behavior therapy,Third wave,1983,0,0,309585,0
+dbt,Dialectical behavior therapy,Third wave,1984,0,0,318317,0
+dbt,Dialectical behavior therapy,Third wave,1985,0,0,335442,0
+dbt,Dialectical behavior therapy,Third wave,1986,0,0,349819,0
+dbt,Dialectical behavior therapy,Third wave,1987,1,0,368059,0.27
+dbt,Dialectical behavior therapy,Third wave,1988,0,0,387105,0
+dbt,Dialectical behavior therapy,Third wave,1989,0,0,402906,0
+dbt,Dialectical behavior therapy,Third wave,1990,0,0,410999,0
+dbt,Dialectical behavior therapy,Third wave,1991,1,1,413322,0.24
+dbt,Dialectical behavior therapy,Third wave,1992,0,0,418129,0
+dbt,Dialectical behavior therapy,Third wave,1993,3,1,427793,0.7
+dbt,Dialectical behavior therapy,Third wave,1994,4,2,439242,0.91
+dbt,Dialectical behavior therapy,Third wave,1995,1,0,449343,0.22
+dbt,Dialectical behavior therapy,Third wave,1996,3,0,458817,0.65
+dbt,Dialectical behavior therapy,Third wave,1997,4,0,456896,0.88
+dbt,Dialectical behavior therapy,Third wave,1998,4,0,474778,0.84
+dbt,Dialectical behavior therapy,Third wave,1999,7,2,493927,1.42
+dbt,Dialectical behavior therapy,Third wave,2000,5,0,532638,0.94
+dbt,Dialectical behavior therapy,Third wave,2001,10,1,547644,1.83
+dbt,Dialectical behavior therapy,Third wave,2002,10,2,565486,1.77
+dbt,Dialectical behavior therapy,Third wave,2003,13,3,594602,2.19
+dbt,Dialectical behavior therapy,Third wave,2004,16,2,639792,2.5
+dbt,Dialectical behavior therapy,Third wave,2005,15,3,700541,2.14
+dbt,Dialectical behavior therapy,Third wave,2006,22,2,750416,2.93
+dbt,Dialectical behavior therapy,Third wave,2007,25,2,786776,3.18
+dbt,Dialectical behavior therapy,Third wave,2008,24,4,837237,2.87
+dbt,Dialectical behavior therapy,Third wave,2009,29,5,877684,3.3
+dbt,Dialectical behavior therapy,Third wave,2010,43,7,942305,4.56
+dbt,Dialectical behavior therapy,Third wave,2011,46,9,1020838,4.51
+dbt,Dialectical behavior therapy,Third wave,2012,49,13,1090492,4.49
+dbt,Dialectical behavior therapy,Third wave,2013,61,10,1150069,5.3
+dbt,Dialectical behavior therapy,Third wave,2014,62,13,1205837,5.14
+dbt,Dialectical behavior therapy,Third wave,2015,86,12,1258050,6.84
+dbt,Dialectical behavior therapy,Third wave,2016,88,13,1285487,6.85
+dbt,Dialectical behavior therapy,Third wave,2017,82,12,1304350,6.29
+dbt,Dialectical behavior therapy,Third wave,2018,97,14,1351689,7.18
+dbt,Dialectical behavior therapy,Third wave,2019,108,13,1419021,7.61
+dbt,Dialectical behavior therapy,Third wave,2020,122,16,1641189,7.43
+dbt,Dialectical behavior therapy,Third wave,2021,147,18,1787623,8.22
+dbt,Dialectical behavior therapy,Third wave,2022,155,20,1783735,8.69
+dbt,Dialectical behavior therapy,Third wave,2023,155,15,1697467,9.13
+dbt,Dialectical behavior therapy,Third wave,2024,165,25,1740314,9.48
+dbt,Dialectical behavior therapy,Third wave,2025,216,35,1882704,11.47
+emdr,EMDR,Other evidence-based,1950,0,0,85773,0
+emdr,EMDR,Other evidence-based,1951,0,0,103833,0
+emdr,EMDR,Other evidence-based,1952,0,0,108168,0
+emdr,EMDR,Other evidence-based,1953,0,0,108934,0
+emdr,EMDR,Other evidence-based,1954,0,0,105941,0
+emdr,EMDR,Other evidence-based,1955,0,0,108559,0
+emdr,EMDR,Other evidence-based,1956,0,0,107014,0
+emdr,EMDR,Other evidence-based,1957,0,0,111522,0
+emdr,EMDR,Other evidence-based,1958,0,0,109468,0
+emdr,EMDR,Other evidence-based,1959,0,0,109994,0
+emdr,EMDR,Other evidence-based,1960,0,0,112216,0
+emdr,EMDR,Other evidence-based,1961,0,0,120174,0
+emdr,EMDR,Other evidence-based,1962,0,0,125686,0
+emdr,EMDR,Other evidence-based,1963,0,0,141537,0
+emdr,EMDR,Other evidence-based,1964,0,0,162108,0
+emdr,EMDR,Other evidence-based,1965,0,0,176729,0
+emdr,EMDR,Other evidence-based,1966,0,0,180185,0
+emdr,EMDR,Other evidence-based,1967,0,0,192073,0
+emdr,EMDR,Other evidence-based,1968,0,0,208155,0
+emdr,EMDR,Other evidence-based,1969,0,0,215364,0
+emdr,EMDR,Other evidence-based,1970,0,0,219425,0
+emdr,EMDR,Other evidence-based,1971,0,0,223658,0
+emdr,EMDR,Other evidence-based,1972,0,0,227949,0
+emdr,EMDR,Other evidence-based,1973,0,0,231157,0
+emdr,EMDR,Other evidence-based,1974,0,0,235122,0
+emdr,EMDR,Other evidence-based,1975,0,0,249242,0
+emdr,EMDR,Other evidence-based,1976,0,0,255030,0
+emdr,EMDR,Other evidence-based,1977,0,0,262234,0
+emdr,EMDR,Other evidence-based,1978,0,0,272609,0
+emdr,EMDR,Other evidence-based,1979,0,0,282189,0
+emdr,EMDR,Other evidence-based,1980,0,0,280699,0
+emdr,EMDR,Other evidence-based,1981,0,0,283695,0
+emdr,EMDR,Other evidence-based,1982,0,0,295825,0
+emdr,EMDR,Other evidence-based,1983,0,0,309585,0
+emdr,EMDR,Other evidence-based,1984,0,0,318317,0
+emdr,EMDR,Other evidence-based,1985,0,0,335442,0
+emdr,EMDR,Other evidence-based,1986,0,0,349819,0
+emdr,EMDR,Other evidence-based,1987,0,0,368059,0
+emdr,EMDR,Other evidence-based,1988,0,0,387105,0
+emdr,EMDR,Other evidence-based,1989,1,0,402906,0.25
+emdr,EMDR,Other evidence-based,1990,0,0,410999,0
+emdr,EMDR,Other evidence-based,1991,4,0,413322,0.97
+emdr,EMDR,Other evidence-based,1992,5,0,418129,1.2
+emdr,EMDR,Other evidence-based,1993,11,0,427793,2.57
+emdr,EMDR,Other evidence-based,1994,14,5,439242,3.19
+emdr,EMDR,Other evidence-based,1995,12,2,449343,2.67
+emdr,EMDR,Other evidence-based,1996,12,3,458817,2.62
+emdr,EMDR,Other evidence-based,1997,12,2,456896,2.63
+emdr,EMDR,Other evidence-based,1998,6,3,474778,1.26
+emdr,EMDR,Other evidence-based,1999,15,4,493927,3.04
+emdr,EMDR,Other evidence-based,2000,16,1,532638,3
+emdr,EMDR,Other evidence-based,2001,14,0,547644,2.56
+emdr,EMDR,Other evidence-based,2002,23,3,565486,4.07
+emdr,EMDR,Other evidence-based,2003,13,0,594602,2.19
+emdr,EMDR,Other evidence-based,2004,16,1,639792,2.5
+emdr,EMDR,Other evidence-based,2005,17,0,700541,2.43
+emdr,EMDR,Other evidence-based,2006,13,1,750416,1.73
+emdr,EMDR,Other evidence-based,2007,27,5,786776,3.43
+emdr,EMDR,Other evidence-based,2008,22,3,837237,2.63
+emdr,EMDR,Other evidence-based,2009,20,0,877684,2.28
+emdr,EMDR,Other evidence-based,2010,30,0,942305,3.18
+emdr,EMDR,Other evidence-based,2011,24,2,1020838,2.35
+emdr,EMDR,Other evidence-based,2012,38,5,1090492,3.48
+emdr,EMDR,Other evidence-based,2013,36,5,1150069,3.13
+emdr,EMDR,Other evidence-based,2014,33,6,1205837,2.74
+emdr,EMDR,Other evidence-based,2015,36,9,1258050,2.86
+emdr,EMDR,Other evidence-based,2016,64,13,1285487,4.98
+emdr,EMDR,Other evidence-based,2017,59,9,1304350,4.52
+emdr,EMDR,Other evidence-based,2018,99,6,1351689,7.32
+emdr,EMDR,Other evidence-based,2019,80,9,1419021,5.64
+emdr,EMDR,Other evidence-based,2020,90,9,1641189,5.48
+emdr,EMDR,Other evidence-based,2021,116,10,1787623,6.49
+emdr,EMDR,Other evidence-based,2022,99,8,1783735,5.55
+emdr,EMDR,Other evidence-based,2023,117,14,1697467,6.89
+emdr,EMDR,Other evidence-based,2024,160,15,1740314,9.19
+emdr,EMDR,Other evidence-based,2025,166,20,1882704,8.82
+emotion_focused,Emotion-focused therapy,Humanistic,1950,0,0,85773,0
+emotion_focused,Emotion-focused therapy,Humanistic,1951,0,0,103833,0
+emotion_focused,Emotion-focused therapy,Humanistic,1952,0,0,108168,0
+emotion_focused,Emotion-focused therapy,Humanistic,1953,0,0,108934,0
+emotion_focused,Emotion-focused therapy,Humanistic,1954,0,0,105941,0
+emotion_focused,Emotion-focused therapy,Humanistic,1955,0,0,108559,0
+emotion_focused,Emotion-focused therapy,Humanistic,1956,0,0,107014,0
+emotion_focused,Emotion-focused therapy,Humanistic,1957,0,0,111522,0
+emotion_focused,Emotion-focused therapy,Humanistic,1958,0,0,109468,0
+emotion_focused,Emotion-focused therapy,Humanistic,1959,0,0,109994,0
+emotion_focused,Emotion-focused therapy,Humanistic,1960,0,0,112216,0
+emotion_focused,Emotion-focused therapy,Humanistic,1961,0,0,120174,0
+emotion_focused,Emotion-focused therapy,Humanistic,1962,0,0,125686,0
+emotion_focused,Emotion-focused therapy,Humanistic,1963,0,0,141537,0
+emotion_focused,Emotion-focused therapy,Humanistic,1964,0,0,162108,0
+emotion_focused,Emotion-focused therapy,Humanistic,1965,0,0,176729,0
+emotion_focused,Emotion-focused therapy,Humanistic,1966,0,0,180185,0
+emotion_focused,Emotion-focused therapy,Humanistic,1967,0,0,192073,0
+emotion_focused,Emotion-focused therapy,Humanistic,1968,0,0,208155,0
+emotion_focused,Emotion-focused therapy,Humanistic,1969,0,0,215364,0
+emotion_focused,Emotion-focused therapy,Humanistic,1970,0,0,219425,0
+emotion_focused,Emotion-focused therapy,Humanistic,1971,0,0,223658,0
+emotion_focused,Emotion-focused therapy,Humanistic,1972,0,0,227949,0
+emotion_focused,Emotion-focused therapy,Humanistic,1973,0,0,231157,0
+emotion_focused,Emotion-focused therapy,Humanistic,1974,0,0,235122,0
+emotion_focused,Emotion-focused therapy,Humanistic,1975,0,0,249242,0
+emotion_focused,Emotion-focused therapy,Humanistic,1976,0,0,255030,0
+emotion_focused,Emotion-focused therapy,Humanistic,1977,0,0,262234,0
+emotion_focused,Emotion-focused therapy,Humanistic,1978,0,0,272609,0
+emotion_focused,Emotion-focused therapy,Humanistic,1979,0,0,282189,0
+emotion_focused,Emotion-focused therapy,Humanistic,1980,0,0,280699,0
+emotion_focused,Emotion-focused therapy,Humanistic,1981,0,0,283695,0
+emotion_focused,Emotion-focused therapy,Humanistic,1982,0,0,295825,0
+emotion_focused,Emotion-focused therapy,Humanistic,1983,0,0,309585,0
+emotion_focused,Emotion-focused therapy,Humanistic,1984,0,0,318317,0
+emotion_focused,Emotion-focused therapy,Humanistic,1985,0,0,335442,0
+emotion_focused,Emotion-focused therapy,Humanistic,1986,0,0,349819,0
+emotion_focused,Emotion-focused therapy,Humanistic,1987,0,0,368059,0
+emotion_focused,Emotion-focused therapy,Humanistic,1988,0,0,387105,0
+emotion_focused,Emotion-focused therapy,Humanistic,1989,0,0,402906,0
+emotion_focused,Emotion-focused therapy,Humanistic,1990,0,0,410999,0
+emotion_focused,Emotion-focused therapy,Humanistic,1991,0,0,413322,0
+emotion_focused,Emotion-focused therapy,Humanistic,1992,0,0,418129,0
+emotion_focused,Emotion-focused therapy,Humanistic,1993,1,0,427793,0.23
+emotion_focused,Emotion-focused therapy,Humanistic,1994,0,0,439242,0
+emotion_focused,Emotion-focused therapy,Humanistic,1995,1,1,449343,0.22
+emotion_focused,Emotion-focused therapy,Humanistic,1996,1,1,458817,0.22
+emotion_focused,Emotion-focused therapy,Humanistic,1997,1,0,456896,0.22
+emotion_focused,Emotion-focused therapy,Humanistic,1998,0,0,474778,0
+emotion_focused,Emotion-focused therapy,Humanistic,1999,1,0,493927,0.2
+emotion_focused,Emotion-focused therapy,Humanistic,2000,1,1,532638,0.19
+emotion_focused,Emotion-focused therapy,Humanistic,2001,4,0,547644,0.73
+emotion_focused,Emotion-focused therapy,Humanistic,2002,2,2,565486,0.35
+emotion_focused,Emotion-focused therapy,Humanistic,2003,2,0,594602,0.34
+emotion_focused,Emotion-focused therapy,Humanistic,2004,2,0,639792,0.31
+emotion_focused,Emotion-focused therapy,Humanistic,2005,2,1,700541,0.29
+emotion_focused,Emotion-focused therapy,Humanistic,2006,5,0,750416,0.67
+emotion_focused,Emotion-focused therapy,Humanistic,2007,8,2,786776,1.02
+emotion_focused,Emotion-focused therapy,Humanistic,2008,9,1,837237,1.07
+emotion_focused,Emotion-focused therapy,Humanistic,2009,5,1,877684,0.57
+emotion_focused,Emotion-focused therapy,Humanistic,2010,9,5,942305,0.96
+emotion_focused,Emotion-focused therapy,Humanistic,2011,15,4,1020838,1.47
+emotion_focused,Emotion-focused therapy,Humanistic,2012,17,2,1090492,1.56
+emotion_focused,Emotion-focused therapy,Humanistic,2013,15,2,1150069,1.3
+emotion_focused,Emotion-focused therapy,Humanistic,2014,13,0,1205837,1.08
+emotion_focused,Emotion-focused therapy,Humanistic,2015,13,0,1258050,1.03
+emotion_focused,Emotion-focused therapy,Humanistic,2016,24,2,1285487,1.87
+emotion_focused,Emotion-focused therapy,Humanistic,2017,21,0,1304350,1.61
+emotion_focused,Emotion-focused therapy,Humanistic,2018,21,2,1351689,1.55
+emotion_focused,Emotion-focused therapy,Humanistic,2019,24,3,1419021,1.69
+emotion_focused,Emotion-focused therapy,Humanistic,2020,16,0,1641189,0.97
+emotion_focused,Emotion-focused therapy,Humanistic,2021,25,1,1787623,1.4
+emotion_focused,Emotion-focused therapy,Humanistic,2022,32,4,1783735,1.79
+emotion_focused,Emotion-focused therapy,Humanistic,2023,23,3,1697467,1.35
+emotion_focused,Emotion-focused therapy,Humanistic,2024,30,5,1740314,1.72
+emotion_focused,Emotion-focused therapy,Humanistic,2025,37,4,1882704,1.97
+existential,Existential therapy and logotherapy,Humanistic,1950,0,0,85773,0
+existential,Existential therapy and logotherapy,Humanistic,1951,0,0,103833,0
+existential,Existential therapy and logotherapy,Humanistic,1952,1,0,108168,0.92
+existential,Existential therapy and logotherapy,Humanistic,1953,1,0,108934,0.92
+existential,Existential therapy and logotherapy,Humanistic,1954,0,0,105941,0
+existential,Existential therapy and logotherapy,Humanistic,1955,1,0,108559,0.92
+existential,Existential therapy and logotherapy,Humanistic,1956,0,0,107014,0
+existential,Existential therapy and logotherapy,Humanistic,1957,0,0,111522,0
+existential,Existential therapy and logotherapy,Humanistic,1958,2,0,109468,1.83
+existential,Existential therapy and logotherapy,Humanistic,1959,0,0,109994,0
+existential,Existential therapy and logotherapy,Humanistic,1960,3,0,112216,2.67
+existential,Existential therapy and logotherapy,Humanistic,1961,3,0,120174,2.5
+existential,Existential therapy and logotherapy,Humanistic,1962,1,0,125686,0.8
+existential,Existential therapy and logotherapy,Humanistic,1963,1,0,141537,0.71
+existential,Existential therapy and logotherapy,Humanistic,1964,1,0,162108,0.62
+existential,Existential therapy and logotherapy,Humanistic,1965,2,0,176729,1.13
+existential,Existential therapy and logotherapy,Humanistic,1966,1,0,180185,0.55
+existential,Existential therapy and logotherapy,Humanistic,1967,5,0,192073,2.6
+existential,Existential therapy and logotherapy,Humanistic,1968,1,0,208155,0.48
+existential,Existential therapy and logotherapy,Humanistic,1969,1,0,215364,0.46
+existential,Existential therapy and logotherapy,Humanistic,1970,1,0,219425,0.46
+existential,Existential therapy and logotherapy,Humanistic,1971,2,0,223658,0.89
+existential,Existential therapy and logotherapy,Humanistic,1972,2,0,227949,0.88
+existential,Existential therapy and logotherapy,Humanistic,1973,0,0,231157,0
+existential,Existential therapy and logotherapy,Humanistic,1974,2,0,235122,0.85
+existential,Existential therapy and logotherapy,Humanistic,1975,3,0,249242,1.2
+existential,Existential therapy and logotherapy,Humanistic,1976,1,0,255030,0.39
+existential,Existential therapy and logotherapy,Humanistic,1977,1,0,262234,0.38
+existential,Existential therapy and logotherapy,Humanistic,1978,3,0,272609,1.1
+existential,Existential therapy and logotherapy,Humanistic,1979,3,0,282189,1.06
+existential,Existential therapy and logotherapy,Humanistic,1980,1,0,280699,0.36
+existential,Existential therapy and logotherapy,Humanistic,1981,3,0,283695,1.06
+existential,Existential therapy and logotherapy,Humanistic,1982,0,0,295825,0
+existential,Existential therapy and logotherapy,Humanistic,1983,4,1,309585,1.29
+existential,Existential therapy and logotherapy,Humanistic,1984,0,0,318317,0
+existential,Existential therapy and logotherapy,Humanistic,1985,1,0,335442,0.3
+existential,Existential therapy and logotherapy,Humanistic,1986,2,0,349819,0.57
+existential,Existential therapy and logotherapy,Humanistic,1987,3,0,368059,0.82
+existential,Existential therapy and logotherapy,Humanistic,1988,0,0,387105,0
+existential,Existential therapy and logotherapy,Humanistic,1989,0,0,402906,0
+existential,Existential therapy and logotherapy,Humanistic,1990,3,0,410999,0.73
+existential,Existential therapy and logotherapy,Humanistic,1991,1,0,413322,0.24
+existential,Existential therapy and logotherapy,Humanistic,1992,1,0,418129,0.24
+existential,Existential therapy and logotherapy,Humanistic,1993,1,0,427793,0.23
+existential,Existential therapy and logotherapy,Humanistic,1994,1,0,439242,0.23
+existential,Existential therapy and logotherapy,Humanistic,1995,2,0,449343,0.45
+existential,Existential therapy and logotherapy,Humanistic,1996,1,0,458817,0.22
+existential,Existential therapy and logotherapy,Humanistic,1997,0,0,456896,0
+existential,Existential therapy and logotherapy,Humanistic,1998,4,0,474778,0.84
+existential,Existential therapy and logotherapy,Humanistic,1999,0,0,493927,0
+existential,Existential therapy and logotherapy,Humanistic,2000,1,0,532638,0.19
+existential,Existential therapy and logotherapy,Humanistic,2001,1,0,547644,0.18
+existential,Existential therapy and logotherapy,Humanistic,2002,2,0,565486,0.35
+existential,Existential therapy and logotherapy,Humanistic,2003,5,1,594602,0.84
+existential,Existential therapy and logotherapy,Humanistic,2004,6,0,639792,0.94
+existential,Existential therapy and logotherapy,Humanistic,2005,5,0,700541,0.71
+existential,Existential therapy and logotherapy,Humanistic,2006,13,0,750416,1.73
+existential,Existential therapy and logotherapy,Humanistic,2007,4,0,786776,0.51
+existential,Existential therapy and logotherapy,Humanistic,2008,2,0,837237,0.24
+existential,Existential therapy and logotherapy,Humanistic,2009,4,1,877684,0.46
+existential,Existential therapy and logotherapy,Humanistic,2010,4,1,942305,0.42
+existential,Existential therapy and logotherapy,Humanistic,2011,2,1,1020838,0.2
+existential,Existential therapy and logotherapy,Humanistic,2012,2,0,1090492,0.18
+existential,Existential therapy and logotherapy,Humanistic,2013,12,2,1150069,1.04
+existential,Existential therapy and logotherapy,Humanistic,2014,9,0,1205837,0.75
+existential,Existential therapy and logotherapy,Humanistic,2015,11,0,1258050,0.87
+existential,Existential therapy and logotherapy,Humanistic,2016,8,0,1285487,0.62
+existential,Existential therapy and logotherapy,Humanistic,2017,5,1,1304350,0.38
+existential,Existential therapy and logotherapy,Humanistic,2018,8,2,1351689,0.59
+existential,Existential therapy and logotherapy,Humanistic,2019,5,0,1419021,0.35
+existential,Existential therapy and logotherapy,Humanistic,2020,13,0,1641189,0.79
+existential,Existential therapy and logotherapy,Humanistic,2021,25,3,1787623,1.4
+existential,Existential therapy and logotherapy,Humanistic,2022,16,4,1783735,0.9
+existential,Existential therapy and logotherapy,Humanistic,2023,16,3,1697467,0.94
+existential,Existential therapy and logotherapy,Humanistic,2024,15,2,1740314,0.86
+existential,Existential therapy and logotherapy,Humanistic,2025,23,2,1882704,1.22
+gestalt,Gestalt therapy,Humanistic,1950,0,0,85773,0
+gestalt,Gestalt therapy,Humanistic,1951,0,0,103833,0
+gestalt,Gestalt therapy,Humanistic,1952,0,0,108168,0
+gestalt,Gestalt therapy,Humanistic,1953,0,0,108934,0
+gestalt,Gestalt therapy,Humanistic,1954,0,0,105941,0
+gestalt,Gestalt therapy,Humanistic,1955,0,0,108559,0
+gestalt,Gestalt therapy,Humanistic,1956,0,0,107014,0
+gestalt,Gestalt therapy,Humanistic,1957,0,0,111522,0
+gestalt,Gestalt therapy,Humanistic,1958,0,0,109468,0
+gestalt,Gestalt therapy,Humanistic,1959,0,0,109994,0
+gestalt,Gestalt therapy,Humanistic,1960,0,0,112216,0
+gestalt,Gestalt therapy,Humanistic,1961,0,0,120174,0
+gestalt,Gestalt therapy,Humanistic,1962,0,0,125686,0
+gestalt,Gestalt therapy,Humanistic,1963,0,0,141537,0
+gestalt,Gestalt therapy,Humanistic,1964,0,0,162108,0
+gestalt,Gestalt therapy,Humanistic,1965,0,0,176729,0
+gestalt,Gestalt therapy,Humanistic,1966,0,0,180185,0
+gestalt,Gestalt therapy,Humanistic,1967,0,0,192073,0
+gestalt,Gestalt therapy,Humanistic,1968,0,0,208155,0
+gestalt,Gestalt therapy,Humanistic,1969,0,0,215364,0
+gestalt,Gestalt therapy,Humanistic,1970,0,0,219425,0
+gestalt,Gestalt therapy,Humanistic,1971,1,0,223658,0.45
+gestalt,Gestalt therapy,Humanistic,1972,1,0,227949,0.44
+gestalt,Gestalt therapy,Humanistic,1973,1,0,231157,0.43
+gestalt,Gestalt therapy,Humanistic,1974,3,0,235122,1.28
+gestalt,Gestalt therapy,Humanistic,1975,3,0,249242,1.2
+gestalt,Gestalt therapy,Humanistic,1976,2,0,255030,0.78
+gestalt,Gestalt therapy,Humanistic,1977,3,1,262234,1.14
+gestalt,Gestalt therapy,Humanistic,1978,6,0,272609,2.2
+gestalt,Gestalt therapy,Humanistic,1979,6,0,282189,2.13
+gestalt,Gestalt therapy,Humanistic,1980,3,0,280699,1.07
+gestalt,Gestalt therapy,Humanistic,1981,4,0,283695,1.41
+gestalt,Gestalt therapy,Humanistic,1982,3,0,295825,1.01
+gestalt,Gestalt therapy,Humanistic,1983,1,0,309585,0.32
+gestalt,Gestalt therapy,Humanistic,1984,1,0,318317,0.31
+gestalt,Gestalt therapy,Humanistic,1985,2,0,335442,0.6
+gestalt,Gestalt therapy,Humanistic,1986,3,0,349819,0.86
+gestalt,Gestalt therapy,Humanistic,1987,0,0,368059,0
+gestalt,Gestalt therapy,Humanistic,1988,0,0,387105,0
+gestalt,Gestalt therapy,Humanistic,1989,2,0,402906,0.5
+gestalt,Gestalt therapy,Humanistic,1990,1,0,410999,0.24
+gestalt,Gestalt therapy,Humanistic,1991,1,0,413322,0.24
+gestalt,Gestalt therapy,Humanistic,1992,2,0,418129,0.48
+gestalt,Gestalt therapy,Humanistic,1993,0,0,427793,0
+gestalt,Gestalt therapy,Humanistic,1994,2,0,439242,0.46
+gestalt,Gestalt therapy,Humanistic,1995,0,0,449343,0
+gestalt,Gestalt therapy,Humanistic,1996,0,0,458817,0
+gestalt,Gestalt therapy,Humanistic,1997,0,0,456896,0
+gestalt,Gestalt therapy,Humanistic,1998,0,0,474778,0
+gestalt,Gestalt therapy,Humanistic,1999,1,0,493927,0.2
+gestalt,Gestalt therapy,Humanistic,2000,1,0,532638,0.19
+gestalt,Gestalt therapy,Humanistic,2001,0,0,547644,0
+gestalt,Gestalt therapy,Humanistic,2002,0,0,565486,0
+gestalt,Gestalt therapy,Humanistic,2003,2,0,594602,0.34
+gestalt,Gestalt therapy,Humanistic,2004,2,1,639792,0.31
+gestalt,Gestalt therapy,Humanistic,2005,0,0,700541,0
+gestalt,Gestalt therapy,Humanistic,2006,0,0,750416,0
+gestalt,Gestalt therapy,Humanistic,2007,3,0,786776,0.38
+gestalt,Gestalt therapy,Humanistic,2008,1,0,837237,0.12
+gestalt,Gestalt therapy,Humanistic,2009,2,0,877684,0.23
+gestalt,Gestalt therapy,Humanistic,2010,1,0,942305,0.11
+gestalt,Gestalt therapy,Humanistic,2011,2,0,1020838,0.2
+gestalt,Gestalt therapy,Humanistic,2012,2,0,1090492,0.18
+gestalt,Gestalt therapy,Humanistic,2013,5,1,1150069,0.43
+gestalt,Gestalt therapy,Humanistic,2014,4,1,1205837,0.33
+gestalt,Gestalt therapy,Humanistic,2015,7,3,1258050,0.56
+gestalt,Gestalt therapy,Humanistic,2016,3,1,1285487,0.23
+gestalt,Gestalt therapy,Humanistic,2017,3,0,1304350,0.23
+gestalt,Gestalt therapy,Humanistic,2018,1,0,1351689,0.07
+gestalt,Gestalt therapy,Humanistic,2019,3,0,1419021,0.21
+gestalt,Gestalt therapy,Humanistic,2020,4,0,1641189,0.24
+gestalt,Gestalt therapy,Humanistic,2021,4,0,1787623,0.22
+gestalt,Gestalt therapy,Humanistic,2022,5,0,1783735,0.28
+gestalt,Gestalt therapy,Humanistic,2023,1,0,1697467,0.06
+gestalt,Gestalt therapy,Humanistic,2024,5,0,1740314,0.29
+gestalt,Gestalt therapy,Humanistic,2025,8,0,1882704,0.42
+ipt,Interpersonal psychotherapy,Other evidence-based,1950,0,0,85773,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1951,0,0,103833,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1952,0,0,108168,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1953,0,0,108934,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1954,0,0,105941,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1955,0,0,108559,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1956,0,0,107014,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1957,0,0,111522,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1958,0,0,109468,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1959,0,0,109994,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1960,0,0,112216,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1961,0,0,120174,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1962,0,0,125686,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1963,0,0,141537,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1964,0,0,162108,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1965,0,0,176729,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1966,0,0,180185,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1967,0,0,192073,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1968,0,0,208155,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1969,0,0,215364,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1970,0,0,219425,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1971,0,0,223658,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1972,0,0,227949,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1973,0,0,231157,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1974,0,0,235122,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1975,1,0,249242,0.4
+ipt,Interpersonal psychotherapy,Other evidence-based,1976,0,0,255030,0
+ipt,Interpersonal psychotherapy,Other evidence-based,1977,1,0,262234,0.38
+ipt,Interpersonal psychotherapy,Other evidence-based,1978,1,0,272609,0.37
+ipt,Interpersonal psychotherapy,Other evidence-based,1979,2,2,282189,0.71
+ipt,Interpersonal psychotherapy,Other evidence-based,1980,1,1,280699,0.36
+ipt,Interpersonal psychotherapy,Other evidence-based,1981,2,1,283695,0.7
+ipt,Interpersonal psychotherapy,Other evidence-based,1982,1,1,295825,0.34
+ipt,Interpersonal psychotherapy,Other evidence-based,1983,3,1,309585,0.97
+ipt,Interpersonal psychotherapy,Other evidence-based,1984,1,0,318317,0.31
+ipt,Interpersonal psychotherapy,Other evidence-based,1985,2,0,335442,0.6
+ipt,Interpersonal psychotherapy,Other evidence-based,1986,5,1,349819,1.43
+ipt,Interpersonal psychotherapy,Other evidence-based,1987,4,0,368059,1.09
+ipt,Interpersonal psychotherapy,Other evidence-based,1988,2,0,387105,0.52
+ipt,Interpersonal psychotherapy,Other evidence-based,1989,4,1,402906,0.99
+ipt,Interpersonal psychotherapy,Other evidence-based,1990,5,2,410999,1.22
+ipt,Interpersonal psychotherapy,Other evidence-based,1991,7,4,413322,1.69
+ipt,Interpersonal psychotherapy,Other evidence-based,1992,8,3,418129,1.91
+ipt,Interpersonal psychotherapy,Other evidence-based,1993,6,4,427793,1.4
+ipt,Interpersonal psychotherapy,Other evidence-based,1994,15,2,439242,3.41
+ipt,Interpersonal psychotherapy,Other evidence-based,1995,7,4,449343,1.56
+ipt,Interpersonal psychotherapy,Other evidence-based,1996,17,8,458817,3.71
+ipt,Interpersonal psychotherapy,Other evidence-based,1997,21,2,456896,4.6
+ipt,Interpersonal psychotherapy,Other evidence-based,1998,11,4,474778,2.32
+ipt,Interpersonal psychotherapy,Other evidence-based,1999,17,10,493927,3.44
+ipt,Interpersonal psychotherapy,Other evidence-based,2000,19,6,532638,3.57
+ipt,Interpersonal psychotherapy,Other evidence-based,2001,26,5,547644,4.75
+ipt,Interpersonal psychotherapy,Other evidence-based,2002,22,6,565486,3.89
+ipt,Interpersonal psychotherapy,Other evidence-based,2003,16,5,594602,2.69
+ipt,Interpersonal psychotherapy,Other evidence-based,2004,30,4,639792,4.69
+ipt,Interpersonal psychotherapy,Other evidence-based,2005,24,7,700541,3.43
+ipt,Interpersonal psychotherapy,Other evidence-based,2006,34,9,750416,4.53
+ipt,Interpersonal psychotherapy,Other evidence-based,2007,49,21,786776,6.23
+ipt,Interpersonal psychotherapy,Other evidence-based,2008,46,14,837237,5.49
+ipt,Interpersonal psychotherapy,Other evidence-based,2009,38,17,877684,4.33
+ipt,Interpersonal psychotherapy,Other evidence-based,2010,40,22,942305,4.24
+ipt,Interpersonal psychotherapy,Other evidence-based,2011,37,17,1020838,3.62
+ipt,Interpersonal psychotherapy,Other evidence-based,2012,61,23,1090492,5.59
+ipt,Interpersonal psychotherapy,Other evidence-based,2013,47,12,1150069,4.09
+ipt,Interpersonal psychotherapy,Other evidence-based,2014,56,15,1205837,4.64
+ipt,Interpersonal psychotherapy,Other evidence-based,2015,46,18,1258050,3.66
+ipt,Interpersonal psychotherapy,Other evidence-based,2016,76,30,1285487,5.91
+ipt,Interpersonal psychotherapy,Other evidence-based,2017,52,16,1304350,3.99
+ipt,Interpersonal psychotherapy,Other evidence-based,2018,49,14,1351689,3.63
+ipt,Interpersonal psychotherapy,Other evidence-based,2019,55,19,1419021,3.88
+ipt,Interpersonal psychotherapy,Other evidence-based,2020,65,15,1641189,3.96
+ipt,Interpersonal psychotherapy,Other evidence-based,2021,66,20,1787623,3.69
+ipt,Interpersonal psychotherapy,Other evidence-based,2022,56,15,1783735,3.14
+ipt,Interpersonal psychotherapy,Other evidence-based,2023,53,11,1697467,3.12
+ipt,Interpersonal psychotherapy,Other evidence-based,2024,58,14,1740314,3.33
+ipt,Interpersonal psychotherapy,Other evidence-based,2025,53,13,1882704,2.82
+jungian,Jungian analytical psychology,Psychodynamic,1950,0,0,85773,0
+jungian,Jungian analytical psychology,Psychodynamic,1951,1,0,103833,0.96
+jungian,Jungian analytical psychology,Psychodynamic,1952,0,0,108168,0
+jungian,Jungian analytical psychology,Psychodynamic,1953,2,0,108934,1.84
+jungian,Jungian analytical psychology,Psychodynamic,1954,0,0,105941,0
+jungian,Jungian analytical psychology,Psychodynamic,1955,1,0,108559,0.92
+jungian,Jungian analytical psychology,Psychodynamic,1956,1,0,107014,0.93
+jungian,Jungian analytical psychology,Psychodynamic,1957,1,0,111522,0.9
+jungian,Jungian analytical psychology,Psychodynamic,1958,3,0,109468,2.74
+jungian,Jungian analytical psychology,Psychodynamic,1959,0,0,109994,0
+jungian,Jungian analytical psychology,Psychodynamic,1960,2,0,112216,1.78
+jungian,Jungian analytical psychology,Psychodynamic,1961,2,0,120174,1.66
+jungian,Jungian analytical psychology,Psychodynamic,1962,1,0,125686,0.8
+jungian,Jungian analytical psychology,Psychodynamic,1963,0,0,141537,0
+jungian,Jungian analytical psychology,Psychodynamic,1964,2,0,162108,1.23
+jungian,Jungian analytical psychology,Psychodynamic,1965,1,0,176729,0.57
+jungian,Jungian analytical psychology,Psychodynamic,1966,2,0,180185,1.11
+jungian,Jungian analytical psychology,Psychodynamic,1967,2,0,192073,1.04
+jungian,Jungian analytical psychology,Psychodynamic,1968,2,0,208155,0.96
+jungian,Jungian analytical psychology,Psychodynamic,1969,5,0,215364,2.32
+jungian,Jungian analytical psychology,Psychodynamic,1970,1,0,219425,0.46
+jungian,Jungian analytical psychology,Psychodynamic,1971,1,0,223658,0.45
+jungian,Jungian analytical psychology,Psychodynamic,1972,0,0,227949,0
+jungian,Jungian analytical psychology,Psychodynamic,1973,4,0,231157,1.73
+jungian,Jungian analytical psychology,Psychodynamic,1974,1,0,235122,0.43
+jungian,Jungian analytical psychology,Psychodynamic,1975,4,0,249242,1.6
+jungian,Jungian analytical psychology,Psychodynamic,1976,11,0,255030,4.31
+jungian,Jungian analytical psychology,Psychodynamic,1977,3,0,262234,1.14
+jungian,Jungian analytical psychology,Psychodynamic,1978,2,0,272609,0.73
+jungian,Jungian analytical psychology,Psychodynamic,1979,4,0,282189,1.42
+jungian,Jungian analytical psychology,Psychodynamic,1980,6,0,280699,2.14
+jungian,Jungian analytical psychology,Psychodynamic,1981,4,0,283695,1.41
+jungian,Jungian analytical psychology,Psychodynamic,1982,7,0,295825,2.37
+jungian,Jungian analytical psychology,Psychodynamic,1983,7,1,309585,2.26
+jungian,Jungian analytical psychology,Psychodynamic,1984,5,0,318317,1.57
+jungian,Jungian analytical psychology,Psychodynamic,1985,1,0,335442,0.3
+jungian,Jungian analytical psychology,Psychodynamic,1986,7,0,349819,2
+jungian,Jungian analytical psychology,Psychodynamic,1987,1,0,368059,0.27
+jungian,Jungian analytical psychology,Psychodynamic,1988,7,0,387105,1.81
+jungian,Jungian analytical psychology,Psychodynamic,1989,7,0,402906,1.74
+jungian,Jungian analytical psychology,Psychodynamic,1990,6,0,410999,1.46
+jungian,Jungian analytical psychology,Psychodynamic,1991,3,0,413322,0.73
+jungian,Jungian analytical psychology,Psychodynamic,1992,6,0,418129,1.43
+jungian,Jungian analytical psychology,Psychodynamic,1993,6,0,427793,1.4
+jungian,Jungian analytical psychology,Psychodynamic,1994,3,0,439242,0.68
+jungian,Jungian analytical psychology,Psychodynamic,1995,9,0,449343,2
+jungian,Jungian analytical psychology,Psychodynamic,1996,14,0,458817,3.05
+jungian,Jungian analytical psychology,Psychodynamic,1997,6,0,456896,1.31
+jungian,Jungian analytical psychology,Psychodynamic,1998,7,0,474778,1.47
+jungian,Jungian analytical psychology,Psychodynamic,1999,5,0,493927,1.01
+jungian,Jungian analytical psychology,Psychodynamic,2000,9,0,532638,1.69
+jungian,Jungian analytical psychology,Psychodynamic,2001,6,0,547644,1.1
+jungian,Jungian analytical psychology,Psychodynamic,2002,7,0,565486,1.24
+jungian,Jungian analytical psychology,Psychodynamic,2003,17,1,594602,2.86
+jungian,Jungian analytical psychology,Psychodynamic,2004,7,0,639792,1.09
+jungian,Jungian analytical psychology,Psychodynamic,2005,15,0,700541,2.14
+jungian,Jungian analytical psychology,Psychodynamic,2006,17,0,750416,2.27
+jungian,Jungian analytical psychology,Psychodynamic,2007,9,0,786776,1.14
+jungian,Jungian analytical psychology,Psychodynamic,2008,15,0,837237,1.79
+jungian,Jungian analytical psychology,Psychodynamic,2009,11,0,877684,1.25
+jungian,Jungian analytical psychology,Psychodynamic,2010,19,0,942305,2.02
+jungian,Jungian analytical psychology,Psychodynamic,2011,17,0,1020838,1.67
+jungian,Jungian analytical psychology,Psychodynamic,2012,17,0,1090492,1.56
+jungian,Jungian analytical psychology,Psychodynamic,2013,9,0,1150069,0.78
+jungian,Jungian analytical psychology,Psychodynamic,2014,13,0,1205837,1.08
+jungian,Jungian analytical psychology,Psychodynamic,2015,16,0,1258050,1.27
+jungian,Jungian analytical psychology,Psychodynamic,2016,13,0,1285487,1.01
+jungian,Jungian analytical psychology,Psychodynamic,2017,15,0,1304350,1.15
+jungian,Jungian analytical psychology,Psychodynamic,2018,13,0,1351689,0.96
+jungian,Jungian analytical psychology,Psychodynamic,2019,12,0,1419021,0.85
+jungian,Jungian analytical psychology,Psychodynamic,2020,21,0,1641189,1.28
+jungian,Jungian analytical psychology,Psychodynamic,2021,21,1,1787623,1.17
+jungian,Jungian analytical psychology,Psychodynamic,2022,32,1,1783735,1.79
+jungian,Jungian analytical psychology,Psychodynamic,2023,19,0,1697467,1.12
+jungian,Jungian analytical psychology,Psychodynamic,2024,26,0,1740314,1.49
+jungian,Jungian analytical psychology,Psychodynamic,2025,16,0,1882704,0.85
+mbct,Mindfulness-based cognitive therapy,Third wave,1950,0,0,85773,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1951,0,0,103833,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1952,0,0,108168,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1953,0,0,108934,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1954,0,0,105941,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1955,0,0,108559,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1956,0,0,107014,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1957,0,0,111522,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1958,0,0,109468,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1959,0,0,109994,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1960,0,0,112216,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1961,0,0,120174,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1962,0,0,125686,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1963,0,0,141537,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1964,0,0,162108,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1965,0,0,176729,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1966,0,0,180185,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1967,0,0,192073,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1968,0,0,208155,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1969,0,0,215364,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1970,0,0,219425,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1971,0,0,223658,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1972,0,0,227949,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1973,0,0,231157,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1974,0,0,235122,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1975,0,0,249242,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1976,0,0,255030,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1977,0,0,262234,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1978,0,0,272609,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1979,0,0,282189,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1980,0,0,280699,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1981,0,0,283695,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1982,0,0,295825,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1983,0,0,309585,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1984,0,0,318317,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1985,0,0,335442,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1986,0,0,349819,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1987,0,0,368059,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1988,0,0,387105,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1989,0,0,402906,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1990,0,0,410999,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1991,0,0,413322,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1992,0,0,418129,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1993,0,0,427793,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1994,0,0,439242,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1995,0,0,449343,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1996,0,0,458817,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1997,0,0,456896,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1998,0,0,474778,0
+mbct,Mindfulness-based cognitive therapy,Third wave,1999,1,0,493927,0.2
+mbct,Mindfulness-based cognitive therapy,Third wave,2000,2,2,532638,0.38
+mbct,Mindfulness-based cognitive therapy,Third wave,2001,2,0,547644,0.37
+mbct,Mindfulness-based cognitive therapy,Third wave,2002,0,0,565486,0
+mbct,Mindfulness-based cognitive therapy,Third wave,2003,1,0,594602,0.17
+mbct,Mindfulness-based cognitive therapy,Third wave,2004,7,1,639792,1.09
+mbct,Mindfulness-based cognitive therapy,Third wave,2005,1,0,700541,0.14
+mbct,Mindfulness-based cognitive therapy,Third wave,2006,6,0,750416,0.8
+mbct,Mindfulness-based cognitive therapy,Third wave,2007,8,2,786776,1.02
+mbct,Mindfulness-based cognitive therapy,Third wave,2008,8,2,837237,0.96
+mbct,Mindfulness-based cognitive therapy,Third wave,2009,21,5,877684,2.39
+mbct,Mindfulness-based cognitive therapy,Third wave,2010,34,13,942305,3.61
+mbct,Mindfulness-based cognitive therapy,Third wave,2011,33,10,1020838,3.23
+mbct,Mindfulness-based cognitive therapy,Third wave,2012,49,19,1090492,4.49
+mbct,Mindfulness-based cognitive therapy,Third wave,2013,45,12,1150069,3.91
+mbct,Mindfulness-based cognitive therapy,Third wave,2014,52,22,1205837,4.31
+mbct,Mindfulness-based cognitive therapy,Third wave,2015,76,24,1258050,6.04
+mbct,Mindfulness-based cognitive therapy,Third wave,2016,81,24,1285487,6.3
+mbct,Mindfulness-based cognitive therapy,Third wave,2017,63,13,1304350,4.83
+mbct,Mindfulness-based cognitive therapy,Third wave,2018,74,19,1351689,5.47
+mbct,Mindfulness-based cognitive therapy,Third wave,2019,82,23,1419021,5.78
+mbct,Mindfulness-based cognitive therapy,Third wave,2020,99,31,1641189,6.03
+mbct,Mindfulness-based cognitive therapy,Third wave,2021,92,19,1787623,5.15
+mbct,Mindfulness-based cognitive therapy,Third wave,2022,113,23,1783735,6.34
+mbct,Mindfulness-based cognitive therapy,Third wave,2023,81,23,1697467,4.77
+mbct,Mindfulness-based cognitive therapy,Third wave,2024,99,29,1740314,5.69
+mbct,Mindfulness-based cognitive therapy,Third wave,2025,104,20,1882704,5.52
+mi,Motivational interviewing,Other evidence-based,1950,0,0,85773,0
+mi,Motivational interviewing,Other evidence-based,1951,0,0,103833,0
+mi,Motivational interviewing,Other evidence-based,1952,0,0,108168,0
+mi,Motivational interviewing,Other evidence-based,1953,0,0,108934,0
+mi,Motivational interviewing,Other evidence-based,1954,0,0,105941,0
+mi,Motivational interviewing,Other evidence-based,1955,0,0,108559,0
+mi,Motivational interviewing,Other evidence-based,1956,0,0,107014,0
+mi,Motivational interviewing,Other evidence-based,1957,0,0,111522,0
+mi,Motivational interviewing,Other evidence-based,1958,0,0,109468,0
+mi,Motivational interviewing,Other evidence-based,1959,0,0,109994,0
+mi,Motivational interviewing,Other evidence-based,1960,0,0,112216,0
+mi,Motivational interviewing,Other evidence-based,1961,0,0,120174,0
+mi,Motivational interviewing,Other evidence-based,1962,0,0,125686,0
+mi,Motivational interviewing,Other evidence-based,1963,0,0,141537,0
+mi,Motivational interviewing,Other evidence-based,1964,0,0,162108,0
+mi,Motivational interviewing,Other evidence-based,1965,0,0,176729,0
+mi,Motivational interviewing,Other evidence-based,1966,0,0,180185,0
+mi,Motivational interviewing,Other evidence-based,1967,0,0,192073,0
+mi,Motivational interviewing,Other evidence-based,1968,0,0,208155,0
+mi,Motivational interviewing,Other evidence-based,1969,0,0,215364,0
+mi,Motivational interviewing,Other evidence-based,1970,0,0,219425,0
+mi,Motivational interviewing,Other evidence-based,1971,0,0,223658,0
+mi,Motivational interviewing,Other evidence-based,1972,0,0,227949,0
+mi,Motivational interviewing,Other evidence-based,1973,0,0,231157,0
+mi,Motivational interviewing,Other evidence-based,1974,0,0,235122,0
+mi,Motivational interviewing,Other evidence-based,1975,0,0,249242,0
+mi,Motivational interviewing,Other evidence-based,1976,0,0,255030,0
+mi,Motivational interviewing,Other evidence-based,1977,0,0,262234,0
+mi,Motivational interviewing,Other evidence-based,1978,0,0,272609,0
+mi,Motivational interviewing,Other evidence-based,1979,0,0,282189,0
+mi,Motivational interviewing,Other evidence-based,1980,0,0,280699,0
+mi,Motivational interviewing,Other evidence-based,1981,0,0,283695,0
+mi,Motivational interviewing,Other evidence-based,1982,0,0,295825,0
+mi,Motivational interviewing,Other evidence-based,1983,0,0,309585,0
+mi,Motivational interviewing,Other evidence-based,1984,0,0,318317,0
+mi,Motivational interviewing,Other evidence-based,1985,0,0,335442,0
+mi,Motivational interviewing,Other evidence-based,1986,0,0,349819,0
+mi,Motivational interviewing,Other evidence-based,1987,0,0,368059,0
+mi,Motivational interviewing,Other evidence-based,1988,0,0,387105,0
+mi,Motivational interviewing,Other evidence-based,1989,1,0,402906,0.25
+mi,Motivational interviewing,Other evidence-based,1990,0,0,410999,0
+mi,Motivational interviewing,Other evidence-based,1991,1,0,413322,0.24
+mi,Motivational interviewing,Other evidence-based,1992,0,0,418129,0
+mi,Motivational interviewing,Other evidence-based,1993,1,0,427793,0.23
+mi,Motivational interviewing,Other evidence-based,1994,1,0,439242,0.23
+mi,Motivational interviewing,Other evidence-based,1995,3,2,449343,0.67
+mi,Motivational interviewing,Other evidence-based,1996,8,2,458817,1.74
+mi,Motivational interviewing,Other evidence-based,1997,4,1,456896,0.88
+mi,Motivational interviewing,Other evidence-based,1998,10,5,474778,2.11
+mi,Motivational interviewing,Other evidence-based,1999,19,7,493927,3.85
+mi,Motivational interviewing,Other evidence-based,2000,16,3,532638,3
+mi,Motivational interviewing,Other evidence-based,2001,29,7,547644,5.3
+mi,Motivational interviewing,Other evidence-based,2002,36,8,565486,6.37
+mi,Motivational interviewing,Other evidence-based,2003,32,9,594602,5.38
+mi,Motivational interviewing,Other evidence-based,2004,57,17,639792,8.91
+mi,Motivational interviewing,Other evidence-based,2005,79,20,700541,11.28
+mi,Motivational interviewing,Other evidence-based,2006,90,32,750416,11.99
+mi,Motivational interviewing,Other evidence-based,2007,125,51,786776,15.89
+mi,Motivational interviewing,Other evidence-based,2008,132,47,837237,15.77
+mi,Motivational interviewing,Other evidence-based,2009,162,61,877684,18.46
+mi,Motivational interviewing,Other evidence-based,2010,220,75,942305,23.35
+mi,Motivational interviewing,Other evidence-based,2011,248,93,1020838,24.29
+mi,Motivational interviewing,Other evidence-based,2012,285,106,1090492,26.13
+mi,Motivational interviewing,Other evidence-based,2013,318,139,1150069,27.65
+mi,Motivational interviewing,Other evidence-based,2014,386,109,1205837,32.01
+mi,Motivational interviewing,Other evidence-based,2015,401,120,1258050,31.87
+mi,Motivational interviewing,Other evidence-based,2016,469,130,1285487,36.48
+mi,Motivational interviewing,Other evidence-based,2017,431,124,1304350,33.04
+mi,Motivational interviewing,Other evidence-based,2018,441,118,1351689,32.63
+mi,Motivational interviewing,Other evidence-based,2019,452,112,1419021,31.85
+mi,Motivational interviewing,Other evidence-based,2020,470,108,1641189,28.64
+mi,Motivational interviewing,Other evidence-based,2021,511,120,1787623,28.59
+mi,Motivational interviewing,Other evidence-based,2022,538,104,1783735,30.16
+mi,Motivational interviewing,Other evidence-based,2023,505,75,1697467,29.75
+mi,Motivational interviewing,Other evidence-based,2024,477,89,1740314,27.41
+mi,Motivational interviewing,Other evidence-based,2025,533,118,1882704,28.31
+narrative,Narrative therapy,Postmodern,1950,0,0,85773,0
+narrative,Narrative therapy,Postmodern,1951,0,0,103833,0
+narrative,Narrative therapy,Postmodern,1952,0,0,108168,0
+narrative,Narrative therapy,Postmodern,1953,0,0,108934,0
+narrative,Narrative therapy,Postmodern,1954,0,0,105941,0
+narrative,Narrative therapy,Postmodern,1955,0,0,108559,0
+narrative,Narrative therapy,Postmodern,1956,0,0,107014,0
+narrative,Narrative therapy,Postmodern,1957,0,0,111522,0
+narrative,Narrative therapy,Postmodern,1958,0,0,109468,0
+narrative,Narrative therapy,Postmodern,1959,0,0,109994,0
+narrative,Narrative therapy,Postmodern,1960,0,0,112216,0
+narrative,Narrative therapy,Postmodern,1961,0,0,120174,0
+narrative,Narrative therapy,Postmodern,1962,0,0,125686,0
+narrative,Narrative therapy,Postmodern,1963,0,0,141537,0
+narrative,Narrative therapy,Postmodern,1964,0,0,162108,0
+narrative,Narrative therapy,Postmodern,1965,0,0,176729,0
+narrative,Narrative therapy,Postmodern,1966,0,0,180185,0
+narrative,Narrative therapy,Postmodern,1967,0,0,192073,0
+narrative,Narrative therapy,Postmodern,1968,0,0,208155,0
+narrative,Narrative therapy,Postmodern,1969,0,0,215364,0
+narrative,Narrative therapy,Postmodern,1970,0,0,219425,0
+narrative,Narrative therapy,Postmodern,1971,0,0,223658,0
+narrative,Narrative therapy,Postmodern,1972,0,0,227949,0
+narrative,Narrative therapy,Postmodern,1973,0,0,231157,0
+narrative,Narrative therapy,Postmodern,1974,0,0,235122,0
+narrative,Narrative therapy,Postmodern,1975,0,0,249242,0
+narrative,Narrative therapy,Postmodern,1976,0,0,255030,0
+narrative,Narrative therapy,Postmodern,1977,0,0,262234,0
+narrative,Narrative therapy,Postmodern,1978,0,0,272609,0
+narrative,Narrative therapy,Postmodern,1979,0,0,282189,0
+narrative,Narrative therapy,Postmodern,1980,0,0,280699,0
+narrative,Narrative therapy,Postmodern,1981,0,0,283695,0
+narrative,Narrative therapy,Postmodern,1982,0,0,295825,0
+narrative,Narrative therapy,Postmodern,1983,0,0,309585,0
+narrative,Narrative therapy,Postmodern,1984,0,0,318317,0
+narrative,Narrative therapy,Postmodern,1985,0,0,335442,0
+narrative,Narrative therapy,Postmodern,1986,0,0,349819,0
+narrative,Narrative therapy,Postmodern,1987,0,0,368059,0
+narrative,Narrative therapy,Postmodern,1988,0,0,387105,0
+narrative,Narrative therapy,Postmodern,1989,0,0,402906,0
+narrative,Narrative therapy,Postmodern,1990,0,0,410999,0
+narrative,Narrative therapy,Postmodern,1991,0,0,413322,0
+narrative,Narrative therapy,Postmodern,1992,0,0,418129,0
+narrative,Narrative therapy,Postmodern,1993,0,0,427793,0
+narrative,Narrative therapy,Postmodern,1994,1,0,439242,0.23
+narrative,Narrative therapy,Postmodern,1995,0,0,449343,0
+narrative,Narrative therapy,Postmodern,1996,1,0,458817,0.22
+narrative,Narrative therapy,Postmodern,1997,4,0,456896,0.88
+narrative,Narrative therapy,Postmodern,1998,4,0,474778,0.84
+narrative,Narrative therapy,Postmodern,1999,3,0,493927,0.61
+narrative,Narrative therapy,Postmodern,2000,1,0,532638,0.19
+narrative,Narrative therapy,Postmodern,2001,3,0,547644,0.55
+narrative,Narrative therapy,Postmodern,2002,2,0,565486,0.35
+narrative,Narrative therapy,Postmodern,2003,1,0,594602,0.17
+narrative,Narrative therapy,Postmodern,2004,2,0,639792,0.31
+narrative,Narrative therapy,Postmodern,2005,4,0,700541,0.57
+narrative,Narrative therapy,Postmodern,2006,4,0,750416,0.53
+narrative,Narrative therapy,Postmodern,2007,1,0,786776,0.13
+narrative,Narrative therapy,Postmodern,2008,5,1,837237,0.6
+narrative,Narrative therapy,Postmodern,2009,9,1,877684,1.03
+narrative,Narrative therapy,Postmodern,2010,4,1,942305,0.42
+narrative,Narrative therapy,Postmodern,2011,9,2,1020838,0.88
+narrative,Narrative therapy,Postmodern,2012,14,1,1090492,1.28
+narrative,Narrative therapy,Postmodern,2013,19,2,1150069,1.65
+narrative,Narrative therapy,Postmodern,2014,21,2,1205837,1.74
+narrative,Narrative therapy,Postmodern,2015,17,1,1258050,1.35
+narrative,Narrative therapy,Postmodern,2016,22,0,1285487,1.71
+narrative,Narrative therapy,Postmodern,2017,9,0,1304350,0.69
+narrative,Narrative therapy,Postmodern,2018,26,3,1351689,1.92
+narrative,Narrative therapy,Postmodern,2019,10,1,1419021,0.7
+narrative,Narrative therapy,Postmodern,2020,27,4,1641189,1.65
+narrative,Narrative therapy,Postmodern,2021,24,3,1787623,1.34
+narrative,Narrative therapy,Postmodern,2022,31,5,1783735,1.74
+narrative,Narrative therapy,Postmodern,2023,26,4,1697467,1.53
+narrative,Narrative therapy,Postmodern,2024,31,6,1740314,1.78
+narrative,Narrative therapy,Postmodern,2025,41,10,1882704,2.18
+person_centered,Person-centered therapy,Humanistic,1950,0,0,85773,0
+person_centered,Person-centered therapy,Humanistic,1951,2,0,103833,1.93
+person_centered,Person-centered therapy,Humanistic,1952,2,0,108168,1.85
+person_centered,Person-centered therapy,Humanistic,1953,4,0,108934,3.67
+person_centered,Person-centered therapy,Humanistic,1954,0,0,105941,0
+person_centered,Person-centered therapy,Humanistic,1955,0,0,108559,0
+person_centered,Person-centered therapy,Humanistic,1956,0,0,107014,0
+person_centered,Person-centered therapy,Humanistic,1957,1,0,111522,0.9
+person_centered,Person-centered therapy,Humanistic,1958,2,0,109468,1.83
+person_centered,Person-centered therapy,Humanistic,1959,1,0,109994,0.91
+person_centered,Person-centered therapy,Humanistic,1960,1,0,112216,0.89
+person_centered,Person-centered therapy,Humanistic,1961,0,0,120174,0
+person_centered,Person-centered therapy,Humanistic,1962,0,0,125686,0
+person_centered,Person-centered therapy,Humanistic,1963,0,0,141537,0
+person_centered,Person-centered therapy,Humanistic,1964,1,0,162108,0.62
+person_centered,Person-centered therapy,Humanistic,1965,0,0,176729,0
+person_centered,Person-centered therapy,Humanistic,1966,1,0,180185,0.55
+person_centered,Person-centered therapy,Humanistic,1967,0,0,192073,0
+person_centered,Person-centered therapy,Humanistic,1968,0,0,208155,0
+person_centered,Person-centered therapy,Humanistic,1969,0,0,215364,0
+person_centered,Person-centered therapy,Humanistic,1970,0,0,219425,0
+person_centered,Person-centered therapy,Humanistic,1971,0,0,223658,0
+person_centered,Person-centered therapy,Humanistic,1972,0,0,227949,0
+person_centered,Person-centered therapy,Humanistic,1973,0,0,231157,0
+person_centered,Person-centered therapy,Humanistic,1974,0,0,235122,0
+person_centered,Person-centered therapy,Humanistic,1975,3,0,249242,1.2
+person_centered,Person-centered therapy,Humanistic,1976,1,0,255030,0.39
+person_centered,Person-centered therapy,Humanistic,1977,1,0,262234,0.38
+person_centered,Person-centered therapy,Humanistic,1978,1,0,272609,0.37
+person_centered,Person-centered therapy,Humanistic,1979,3,0,282189,1.06
+person_centered,Person-centered therapy,Humanistic,1980,2,0,280699,0.71
+person_centered,Person-centered therapy,Humanistic,1981,5,0,283695,1.76
+person_centered,Person-centered therapy,Humanistic,1982,0,0,295825,0
+person_centered,Person-centered therapy,Humanistic,1983,0,0,309585,0
+person_centered,Person-centered therapy,Humanistic,1984,1,0,318317,0.31
+person_centered,Person-centered therapy,Humanistic,1985,0,0,335442,0
+person_centered,Person-centered therapy,Humanistic,1986,0,0,349819,0
+person_centered,Person-centered therapy,Humanistic,1987,1,0,368059,0.27
+person_centered,Person-centered therapy,Humanistic,1988,2,1,387105,0.52
+person_centered,Person-centered therapy,Humanistic,1989,4,0,402906,0.99
+person_centered,Person-centered therapy,Humanistic,1990,1,0,410999,0.24
+person_centered,Person-centered therapy,Humanistic,1991,2,0,413322,0.48
+person_centered,Person-centered therapy,Humanistic,1992,1,1,418129,0.24
+person_centered,Person-centered therapy,Humanistic,1993,2,1,427793,0.47
+person_centered,Person-centered therapy,Humanistic,1994,0,0,439242,0
+person_centered,Person-centered therapy,Humanistic,1995,0,0,449343,0
+person_centered,Person-centered therapy,Humanistic,1996,4,2,458817,0.87
+person_centered,Person-centered therapy,Humanistic,1997,4,0,456896,0.88
+person_centered,Person-centered therapy,Humanistic,1998,3,0,474778,0.63
+person_centered,Person-centered therapy,Humanistic,1999,0,0,493927,0
+person_centered,Person-centered therapy,Humanistic,2000,1,0,532638,0.19
+person_centered,Person-centered therapy,Humanistic,2001,0,0,547644,0
+person_centered,Person-centered therapy,Humanistic,2002,1,0,565486,0.18
+person_centered,Person-centered therapy,Humanistic,2003,2,0,594602,0.34
+person_centered,Person-centered therapy,Humanistic,2004,4,2,639792,0.63
+person_centered,Person-centered therapy,Humanistic,2005,2,0,700541,0.29
+person_centered,Person-centered therapy,Humanistic,2006,9,0,750416,1.2
+person_centered,Person-centered therapy,Humanistic,2007,7,1,786776,0.89
+person_centered,Person-centered therapy,Humanistic,2008,4,1,837237,0.48
+person_centered,Person-centered therapy,Humanistic,2009,7,0,877684,0.8
+person_centered,Person-centered therapy,Humanistic,2010,6,2,942305,0.64
+person_centered,Person-centered therapy,Humanistic,2011,6,2,1020838,0.59
+person_centered,Person-centered therapy,Humanistic,2012,11,0,1090492,1.01
+person_centered,Person-centered therapy,Humanistic,2013,13,3,1150069,1.13
+person_centered,Person-centered therapy,Humanistic,2014,10,1,1205837,0.83
+person_centered,Person-centered therapy,Humanistic,2015,8,2,1258050,0.64
+person_centered,Person-centered therapy,Humanistic,2016,19,6,1285487,1.48
+person_centered,Person-centered therapy,Humanistic,2017,20,5,1304350,1.53
+person_centered,Person-centered therapy,Humanistic,2018,14,1,1351689,1.04
+person_centered,Person-centered therapy,Humanistic,2019,13,1,1419021,0.92
+person_centered,Person-centered therapy,Humanistic,2020,16,1,1641189,0.97
+person_centered,Person-centered therapy,Humanistic,2021,10,1,1787623,0.56
+person_centered,Person-centered therapy,Humanistic,2022,20,0,1783735,1.12
+person_centered,Person-centered therapy,Humanistic,2023,15,2,1697467,0.88
+person_centered,Person-centered therapy,Humanistic,2024,16,2,1740314,0.92
+person_centered,Person-centered therapy,Humanistic,2025,24,3,1882704,1.27
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1950,114,0,85773,132.91
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1951,185,0,103833,178.17
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1952,257,0,108168,237.59
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1953,142,0,108934,130.35
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1954,118,0,105941,111.38
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1955,136,0,108559,125.28
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1956,158,0,107014,147.64
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1957,137,0,111522,122.85
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1958,167,0,109468,152.56
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1959,142,0,109994,129.1
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1960,178,0,112216,158.62
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1961,153,0,120174,127.32
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1962,174,0,125686,138.44
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1963,238,0,141537,168.15
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1964,356,0,162108,219.61
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1965,176,0,176729,99.59
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1966,51,0,180185,28.3
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1967,55,0,192073,28.63
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1968,45,0,208155,21.62
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1969,65,0,215364,30.18
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1970,57,0,219425,25.98
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1971,59,0,223658,26.38
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1972,50,0,227949,21.93
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1973,42,0,231157,18.17
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1974,59,0,235122,25.09
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1975,92,0,249242,36.91
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1976,73,0,255030,28.62
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1977,74,0,262234,28.22
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1978,86,0,272609,31.55
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1979,82,0,282189,29.06
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1980,116,0,280699,41.33
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1981,107,0,283695,37.72
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1982,98,0,295825,33.13
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1983,94,0,309585,30.36
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1984,79,0,318317,24.82
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1985,100,1,335442,29.81
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1986,99,0,349819,28.3
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1987,103,0,368059,27.98
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1988,126,1,387105,32.55
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1989,143,1,402906,35.49
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1990,135,1,410999,32.85
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1991,110,1,413322,26.61
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1992,140,1,418129,33.48
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1993,139,1,427793,32.49
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1994,167,2,439242,38.02
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1995,133,0,449343,29.6
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1996,130,0,458817,28.33
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1997,126,2,456896,27.58
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1998,111,0,474778,23.38
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,1999,157,2,493927,31.79
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2000,141,0,532638,26.47
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2001,138,1,547644,25.2
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2002,164,2,565486,29
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2003,147,2,594602,24.72
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2004,160,1,639792,25.01
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2005,179,3,700541,25.55
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2006,200,1,750416,26.65
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2007,190,5,786776,24.15
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2008,192,5,837237,22.93
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2009,236,6,877684,26.89
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2010,206,10,942305,21.86
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2011,231,11,1020838,22.63
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2012,210,15,1090492,19.26
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2013,242,22,1150069,21.04
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2014,283,23,1205837,23.47
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2015,273,14,1258050,21.7
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2016,273,22,1285487,21.24
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2017,282,22,1304350,21.62
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2018,226,15,1351689,16.72
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2019,240,18,1419021,16.91
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2020,270,19,1641189,16.45
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2021,276,13,1787623,15.44
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2022,282,10,1783735,15.81
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2023,279,13,1697467,16.44
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2024,262,14,1740314,15.05
+psychodynamic,Psychodynamic and psychoanalytic therapy,Psychodynamic,2025,285,11,1882704,15.14
+reality,Reality therapy and choice theory,Other,1950,0,0,85773,0
+reality,Reality therapy and choice theory,Other,1951,0,0,103833,0
+reality,Reality therapy and choice theory,Other,1952,0,0,108168,0
+reality,Reality therapy and choice theory,Other,1953,0,0,108934,0
+reality,Reality therapy and choice theory,Other,1954,0,0,105941,0
+reality,Reality therapy and choice theory,Other,1955,0,0,108559,0
+reality,Reality therapy and choice theory,Other,1956,0,0,107014,0
+reality,Reality therapy and choice theory,Other,1957,0,0,111522,0
+reality,Reality therapy and choice theory,Other,1958,0,0,109468,0
+reality,Reality therapy and choice theory,Other,1959,0,0,109994,0
+reality,Reality therapy and choice theory,Other,1960,0,0,112216,0
+reality,Reality therapy and choice theory,Other,1961,0,0,120174,0
+reality,Reality therapy and choice theory,Other,1962,0,0,125686,0
+reality,Reality therapy and choice theory,Other,1963,0,0,141537,0
+reality,Reality therapy and choice theory,Other,1964,0,0,162108,0
+reality,Reality therapy and choice theory,Other,1965,0,0,176729,0
+reality,Reality therapy and choice theory,Other,1966,0,0,180185,0
+reality,Reality therapy and choice theory,Other,1967,0,0,192073,0
+reality,Reality therapy and choice theory,Other,1968,0,0,208155,0
+reality,Reality therapy and choice theory,Other,1969,0,0,215364,0
+reality,Reality therapy and choice theory,Other,1970,0,0,219425,0
+reality,Reality therapy and choice theory,Other,1971,2,0,223658,0.89
+reality,Reality therapy and choice theory,Other,1972,2,0,227949,0.88
+reality,Reality therapy and choice theory,Other,1973,1,0,231157,0.43
+reality,Reality therapy and choice theory,Other,1974,2,0,235122,0.85
+reality,Reality therapy and choice theory,Other,1975,0,0,249242,0
+reality,Reality therapy and choice theory,Other,1976,4,0,255030,1.57
+reality,Reality therapy and choice theory,Other,1977,0,0,262234,0
+reality,Reality therapy and choice theory,Other,1978,1,0,272609,0.37
+reality,Reality therapy and choice theory,Other,1979,0,0,282189,0
+reality,Reality therapy and choice theory,Other,1980,2,0,280699,0.71
+reality,Reality therapy and choice theory,Other,1981,1,0,283695,0.35
+reality,Reality therapy and choice theory,Other,1982,1,0,295825,0.34
+reality,Reality therapy and choice theory,Other,1983,1,0,309585,0.32
+reality,Reality therapy and choice theory,Other,1984,2,0,318317,0.63
+reality,Reality therapy and choice theory,Other,1985,0,0,335442,0
+reality,Reality therapy and choice theory,Other,1986,2,0,349819,0.57
+reality,Reality therapy and choice theory,Other,1987,0,0,368059,0
+reality,Reality therapy and choice theory,Other,1988,4,0,387105,1.03
+reality,Reality therapy and choice theory,Other,1989,1,0,402906,0.25
+reality,Reality therapy and choice theory,Other,1990,1,0,410999,0.24
+reality,Reality therapy and choice theory,Other,1991,2,0,413322,0.48
+reality,Reality therapy and choice theory,Other,1992,3,0,418129,0.72
+reality,Reality therapy and choice theory,Other,1993,0,0,427793,0
+reality,Reality therapy and choice theory,Other,1994,1,0,439242,0.23
+reality,Reality therapy and choice theory,Other,1995,1,0,449343,0.22
+reality,Reality therapy and choice theory,Other,1996,3,1,458817,0.65
+reality,Reality therapy and choice theory,Other,1997,3,0,456896,0.66
+reality,Reality therapy and choice theory,Other,1998,4,0,474778,0.84
+reality,Reality therapy and choice theory,Other,1999,3,0,493927,0.61
+reality,Reality therapy and choice theory,Other,2000,4,0,532638,0.75
+reality,Reality therapy and choice theory,Other,2001,4,0,547644,0.73
+reality,Reality therapy and choice theory,Other,2002,1,0,565486,0.18
+reality,Reality therapy and choice theory,Other,2003,2,0,594602,0.34
+reality,Reality therapy and choice theory,Other,2004,7,0,639792,1.09
+reality,Reality therapy and choice theory,Other,2005,5,0,700541,0.71
+reality,Reality therapy and choice theory,Other,2006,5,0,750416,0.67
+reality,Reality therapy and choice theory,Other,2007,13,0,786776,1.65
+reality,Reality therapy and choice theory,Other,2008,11,1,837237,1.31
+reality,Reality therapy and choice theory,Other,2009,7,0,877684,0.8
+reality,Reality therapy and choice theory,Other,2010,5,0,942305,0.53
+reality,Reality therapy and choice theory,Other,2011,7,0,1020838,0.69
+reality,Reality therapy and choice theory,Other,2012,5,0,1090492,0.46
+reality,Reality therapy and choice theory,Other,2013,13,1,1150069,1.13
+reality,Reality therapy and choice theory,Other,2014,16,4,1205837,1.33
+reality,Reality therapy and choice theory,Other,2015,13,1,1258050,1.03
+reality,Reality therapy and choice theory,Other,2016,18,1,1285487,1.4
+reality,Reality therapy and choice theory,Other,2017,18,1,1304350,1.38
+reality,Reality therapy and choice theory,Other,2018,11,1,1351689,0.81
+reality,Reality therapy and choice theory,Other,2019,9,1,1419021,0.63
+reality,Reality therapy and choice theory,Other,2020,20,1,1641189,1.22
+reality,Reality therapy and choice theory,Other,2021,23,0,1787623,1.29
+reality,Reality therapy and choice theory,Other,2022,22,1,1783735,1.23
+reality,Reality therapy and choice theory,Other,2023,27,1,1697467,1.59
+reality,Reality therapy and choice theory,Other,2024,19,0,1740314,1.09
+reality,Reality therapy and choice theory,Other,2025,30,3,1882704,1.59
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1950,0,0,85773,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1951,0,0,103833,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1952,0,0,108168,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1953,0,0,108934,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1954,0,0,105941,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1955,0,0,108559,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1956,0,0,107014,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1957,0,0,111522,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1958,0,0,109468,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1959,0,0,109994,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1960,0,0,112216,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1961,0,0,120174,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1962,0,0,125686,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1963,0,0,141537,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1964,0,0,162108,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1965,1,0,176729,0.57
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1966,0,0,180185,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1967,0,0,192073,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1968,0,0,208155,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1969,0,0,215364,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1970,1,1,219425,0.46
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1971,0,0,223658,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1972,1,0,227949,0.44
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1973,0,0,231157,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1974,1,0,235122,0.43
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1975,0,0,249242,0
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1976,3,0,255030,1.18
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1977,2,0,262234,0.76
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1978,3,1,272609,1.1
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1979,3,1,282189,1.06
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1980,3,0,280699,1.07
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1981,4,1,283695,1.41
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1982,3,0,295825,1.01
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1983,7,0,309585,2.26
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1984,3,2,318317,0.94
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1985,2,1,335442,0.6
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1986,4,0,349819,1.14
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1987,3,0,368059,0.82
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1988,3,0,387105,0.77
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1989,7,1,402906,1.74
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1990,2,0,410999,0.49
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1991,7,1,413322,1.69
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1992,5,0,418129,1.2
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1993,8,2,427793,1.87
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1994,5,0,439242,1.14
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1995,1,1,449343,0.22
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1996,2,1,458817,0.44
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1997,5,0,456896,1.09
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1998,4,0,474778,0.84
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,1999,1,0,493927,0.2
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2000,1,0,532638,0.19
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2001,4,0,547644,0.73
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2002,1,0,565486,0.18
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2003,4,0,594602,0.67
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2004,7,1,639792,1.09
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2005,5,0,700541,0.71
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2006,3,0,750416,0.4
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2007,4,0,786776,0.51
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2008,5,1,837237,0.6
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2009,1,1,877684,0.11
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2010,4,0,942305,0.42
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2011,6,0,1020838,0.59
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2012,3,1,1090492,0.28
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2013,6,1,1150069,0.52
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2014,8,3,1205837,0.66
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2015,5,2,1258050,0.4
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2016,6,1,1285487,0.47
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2017,15,2,1304350,1.15
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2018,25,5,1351689,1.85
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2019,25,11,1419021,1.76
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2020,16,8,1641189,0.97
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2021,29,11,1787623,1.62
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2022,29,7,1783735,1.63
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2023,39,13,1697467,2.3
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2024,24,7,1740314,1.38
+rebt,Rational emotive behavior therapy,Cognitive-behavioral,2025,25,2,1882704,1.33
+schema,Schema therapy,Third wave,1950,0,0,85773,0
+schema,Schema therapy,Third wave,1951,0,0,103833,0
+schema,Schema therapy,Third wave,1952,0,0,108168,0
+schema,Schema therapy,Third wave,1953,0,0,108934,0
+schema,Schema therapy,Third wave,1954,0,0,105941,0
+schema,Schema therapy,Third wave,1955,0,0,108559,0
+schema,Schema therapy,Third wave,1956,0,0,107014,0
+schema,Schema therapy,Third wave,1957,0,0,111522,0
+schema,Schema therapy,Third wave,1958,0,0,109468,0
+schema,Schema therapy,Third wave,1959,0,0,109994,0
+schema,Schema therapy,Third wave,1960,0,0,112216,0
+schema,Schema therapy,Third wave,1961,0,0,120174,0
+schema,Schema therapy,Third wave,1962,0,0,125686,0
+schema,Schema therapy,Third wave,1963,0,0,141537,0
+schema,Schema therapy,Third wave,1964,0,0,162108,0
+schema,Schema therapy,Third wave,1965,0,0,176729,0
+schema,Schema therapy,Third wave,1966,0,0,180185,0
+schema,Schema therapy,Third wave,1967,0,0,192073,0
+schema,Schema therapy,Third wave,1968,0,0,208155,0
+schema,Schema therapy,Third wave,1969,0,0,215364,0
+schema,Schema therapy,Third wave,1970,0,0,219425,0
+schema,Schema therapy,Third wave,1971,0,0,223658,0
+schema,Schema therapy,Third wave,1972,0,0,227949,0
+schema,Schema therapy,Third wave,1973,0,0,231157,0
+schema,Schema therapy,Third wave,1974,0,0,235122,0
+schema,Schema therapy,Third wave,1975,0,0,249242,0
+schema,Schema therapy,Third wave,1976,0,0,255030,0
+schema,Schema therapy,Third wave,1977,0,0,262234,0
+schema,Schema therapy,Third wave,1978,0,0,272609,0
+schema,Schema therapy,Third wave,1979,0,0,282189,0
+schema,Schema therapy,Third wave,1980,0,0,280699,0
+schema,Schema therapy,Third wave,1981,0,0,283695,0
+schema,Schema therapy,Third wave,1982,0,0,295825,0
+schema,Schema therapy,Third wave,1983,0,0,309585,0
+schema,Schema therapy,Third wave,1984,0,0,318317,0
+schema,Schema therapy,Third wave,1985,0,0,335442,0
+schema,Schema therapy,Third wave,1986,0,0,349819,0
+schema,Schema therapy,Third wave,1987,0,0,368059,0
+schema,Schema therapy,Third wave,1988,0,0,387105,0
+schema,Schema therapy,Third wave,1989,0,0,402906,0
+schema,Schema therapy,Third wave,1990,0,0,410999,0
+schema,Schema therapy,Third wave,1991,0,0,413322,0
+schema,Schema therapy,Third wave,1992,0,0,418129,0
+schema,Schema therapy,Third wave,1993,0,0,427793,0
+schema,Schema therapy,Third wave,1994,0,0,439242,0
+schema,Schema therapy,Third wave,1995,0,0,449343,0
+schema,Schema therapy,Third wave,1996,0,0,458817,0
+schema,Schema therapy,Third wave,1997,0,0,456896,0
+schema,Schema therapy,Third wave,1998,1,0,474778,0.21
+schema,Schema therapy,Third wave,1999,0,0,493927,0
+schema,Schema therapy,Third wave,2000,0,0,532638,0
+schema,Schema therapy,Third wave,2001,0,0,547644,0
+schema,Schema therapy,Third wave,2002,0,0,565486,0
+schema,Schema therapy,Third wave,2003,2,0,594602,0.34
+schema,Schema therapy,Third wave,2004,1,0,639792,0.16
+schema,Schema therapy,Third wave,2005,4,1,700541,0.57
+schema,Schema therapy,Third wave,2006,3,1,750416,0.4
+schema,Schema therapy,Third wave,2007,5,3,786776,0.64
+schema,Schema therapy,Third wave,2008,11,3,837237,1.31
+schema,Schema therapy,Third wave,2009,13,3,877684,1.48
+schema,Schema therapy,Third wave,2010,11,0,942305,1.17
+schema,Schema therapy,Third wave,2011,16,2,1020838,1.57
+schema,Schema therapy,Third wave,2012,16,2,1090492,1.47
+schema,Schema therapy,Third wave,2013,17,1,1150069,1.48
+schema,Schema therapy,Third wave,2014,25,4,1205837,2.07
+schema,Schema therapy,Third wave,2015,24,6,1258050,1.91
+schema,Schema therapy,Third wave,2016,26,7,1285487,2.02
+schema,Schema therapy,Third wave,2017,24,2,1304350,1.84
+schema,Schema therapy,Third wave,2018,43,5,1351689,3.18
+schema,Schema therapy,Third wave,2019,25,1,1419021,1.76
+schema,Schema therapy,Third wave,2020,33,2,1641189,2.01
+schema,Schema therapy,Third wave,2021,39,4,1787623,2.18
+schema,Schema therapy,Third wave,2022,59,5,1783735,3.31
+schema,Schema therapy,Third wave,2023,62,5,1697467,3.65
+schema,Schema therapy,Third wave,2024,73,6,1740314,4.19
+schema,Schema therapy,Third wave,2025,66,12,1882704,3.51
+sfbt,Solution-focused brief therapy,Postmodern,1950,0,0,85773,0
+sfbt,Solution-focused brief therapy,Postmodern,1951,0,0,103833,0
+sfbt,Solution-focused brief therapy,Postmodern,1952,0,0,108168,0
+sfbt,Solution-focused brief therapy,Postmodern,1953,0,0,108934,0
+sfbt,Solution-focused brief therapy,Postmodern,1954,0,0,105941,0
+sfbt,Solution-focused brief therapy,Postmodern,1955,0,0,108559,0
+sfbt,Solution-focused brief therapy,Postmodern,1956,0,0,107014,0
+sfbt,Solution-focused brief therapy,Postmodern,1957,0,0,111522,0
+sfbt,Solution-focused brief therapy,Postmodern,1958,0,0,109468,0
+sfbt,Solution-focused brief therapy,Postmodern,1959,0,0,109994,0
+sfbt,Solution-focused brief therapy,Postmodern,1960,0,0,112216,0
+sfbt,Solution-focused brief therapy,Postmodern,1961,0,0,120174,0
+sfbt,Solution-focused brief therapy,Postmodern,1962,0,0,125686,0
+sfbt,Solution-focused brief therapy,Postmodern,1963,0,0,141537,0
+sfbt,Solution-focused brief therapy,Postmodern,1964,0,0,162108,0
+sfbt,Solution-focused brief therapy,Postmodern,1965,0,0,176729,0
+sfbt,Solution-focused brief therapy,Postmodern,1966,0,0,180185,0
+sfbt,Solution-focused brief therapy,Postmodern,1967,0,0,192073,0
+sfbt,Solution-focused brief therapy,Postmodern,1968,0,0,208155,0
+sfbt,Solution-focused brief therapy,Postmodern,1969,0,0,215364,0
+sfbt,Solution-focused brief therapy,Postmodern,1970,0,0,219425,0
+sfbt,Solution-focused brief therapy,Postmodern,1971,0,0,223658,0
+sfbt,Solution-focused brief therapy,Postmodern,1972,0,0,227949,0
+sfbt,Solution-focused brief therapy,Postmodern,1973,0,0,231157,0
+sfbt,Solution-focused brief therapy,Postmodern,1974,0,0,235122,0
+sfbt,Solution-focused brief therapy,Postmodern,1975,0,0,249242,0
+sfbt,Solution-focused brief therapy,Postmodern,1976,0,0,255030,0
+sfbt,Solution-focused brief therapy,Postmodern,1977,0,0,262234,0
+sfbt,Solution-focused brief therapy,Postmodern,1978,0,0,272609,0
+sfbt,Solution-focused brief therapy,Postmodern,1979,0,0,282189,0
+sfbt,Solution-focused brief therapy,Postmodern,1980,0,0,280699,0
+sfbt,Solution-focused brief therapy,Postmodern,1981,0,0,283695,0
+sfbt,Solution-focused brief therapy,Postmodern,1982,0,0,295825,0
+sfbt,Solution-focused brief therapy,Postmodern,1983,0,0,309585,0
+sfbt,Solution-focused brief therapy,Postmodern,1984,0,0,318317,0
+sfbt,Solution-focused brief therapy,Postmodern,1985,0,0,335442,0
+sfbt,Solution-focused brief therapy,Postmodern,1986,0,0,349819,0
+sfbt,Solution-focused brief therapy,Postmodern,1987,0,0,368059,0
+sfbt,Solution-focused brief therapy,Postmodern,1988,0,0,387105,0
+sfbt,Solution-focused brief therapy,Postmodern,1989,1,0,402906,0.25
+sfbt,Solution-focused brief therapy,Postmodern,1990,1,0,410999,0.24
+sfbt,Solution-focused brief therapy,Postmodern,1991,0,0,413322,0
+sfbt,Solution-focused brief therapy,Postmodern,1992,0,0,418129,0
+sfbt,Solution-focused brief therapy,Postmodern,1993,1,0,427793,0.23
+sfbt,Solution-focused brief therapy,Postmodern,1994,2,0,439242,0.46
+sfbt,Solution-focused brief therapy,Postmodern,1995,7,0,449343,1.56
+sfbt,Solution-focused brief therapy,Postmodern,1996,0,0,458817,0
+sfbt,Solution-focused brief therapy,Postmodern,1997,4,0,456896,0.88
+sfbt,Solution-focused brief therapy,Postmodern,1998,4,0,474778,0.84
+sfbt,Solution-focused brief therapy,Postmodern,1999,4,1,493927,0.81
+sfbt,Solution-focused brief therapy,Postmodern,2000,8,0,532638,1.5
+sfbt,Solution-focused brief therapy,Postmodern,2001,6,0,547644,1.1
+sfbt,Solution-focused brief therapy,Postmodern,2002,3,0,565486,0.53
+sfbt,Solution-focused brief therapy,Postmodern,2003,9,1,594602,1.51
+sfbt,Solution-focused brief therapy,Postmodern,2004,8,1,639792,1.25
+sfbt,Solution-focused brief therapy,Postmodern,2005,6,2,700541,0.86
+sfbt,Solution-focused brief therapy,Postmodern,2006,14,2,750416,1.87
+sfbt,Solution-focused brief therapy,Postmodern,2007,16,3,786776,2.03
+sfbt,Solution-focused brief therapy,Postmodern,2008,15,4,837237,1.79
+sfbt,Solution-focused brief therapy,Postmodern,2009,18,2,877684,2.05
+sfbt,Solution-focused brief therapy,Postmodern,2010,14,1,942305,1.49
+sfbt,Solution-focused brief therapy,Postmodern,2011,23,5,1020838,2.25
+sfbt,Solution-focused brief therapy,Postmodern,2012,30,5,1090492,2.75
+sfbt,Solution-focused brief therapy,Postmodern,2013,37,9,1150069,3.22
+sfbt,Solution-focused brief therapy,Postmodern,2014,31,8,1205837,2.57
+sfbt,Solution-focused brief therapy,Postmodern,2015,25,8,1258050,1.99
+sfbt,Solution-focused brief therapy,Postmodern,2016,42,12,1285487,3.27
+sfbt,Solution-focused brief therapy,Postmodern,2017,39,6,1304350,2.99
+sfbt,Solution-focused brief therapy,Postmodern,2018,40,6,1351689,2.96
+sfbt,Solution-focused brief therapy,Postmodern,2019,37,5,1419021,2.61
+sfbt,Solution-focused brief therapy,Postmodern,2020,44,4,1641189,2.68
+sfbt,Solution-focused brief therapy,Postmodern,2021,54,9,1787623,3.02
+sfbt,Solution-focused brief therapy,Postmodern,2022,56,10,1783735,3.14
+sfbt,Solution-focused brief therapy,Postmodern,2023,50,8,1697467,2.95
+sfbt,Solution-focused brief therapy,Postmodern,2024,58,13,1740314,3.33
+sfbt,Solution-focused brief therapy,Postmodern,2025,76,11,1882704,4.04
