@@ -1,0 +1,174 @@
+---
+title: "History of Counseling Theories: Roots, Reach, and Current Evidence"
+author:
+  - name: Zachary D. Rife
+    orcid: 0009-0002-1156-7064
+date: last-modified
+bibliography: references.bib
+csl: https://www.zotero.org/styles/apa
+abstract: |
+  Counseling theories differ enormously in how much they have been studied, and that difference is easy to mistake for a difference in how well they work. This paper traces `r n_theories` theories from their founding works, measures how much research each has produced, and sets the result beside the best available effect sizes. Publication and trial counts were drawn from PubMed and ClinicalTrials.gov with reproducible title-and-abstract searches; effect sizes, practitioner surveys, and common-factors findings were taken from published meta-analyses and checked against their sources. Cognitive behavioral therapy dominates on every measure: `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials, `r s("cbt_rcts_times_next_highest")` times as many trials as any other theory. At the other end, Jungian, Adlerian, Gestalt, and Bowen family systems therapy each have fewer than `r max_least_rcts + 1` indexed randomized trials. A theory's age did not predict its research volume: the oldest and newest theories appear at both ends. What separated the research-heavy theories was a testing culture: brief, manualized, problem-focused treatments fit the randomized trial and, after the 1990s, the criteria for empirically supported treatment. Yet where theories have been compared directly, differences are small (CBT versus other psychotherapies for depression, g = `r eff("cbt", "vs_active")`), and factors shared by all approaches, such as the therapeutic alliance (r = `r ctx("c49")`), predict outcome across them. A theory with little research is untested, not disproven.
+---
+
+```{r}
+#| label: setup
+library(data.table)
+res <- function(f) fread(file.path("results", f))
+vol <- res("research_volume.csv")
+yr <- res("yearly.csv")
+hl <- res("headline_effects.csv")
+lin <- res("lineage.csv")
+sm <- res("summary.csv")
+ctx_dt <- fread("data/literature/context.csv")
+
+fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
+v <- function(slug, col) vol[get("slug") == slug][[col]]
+s <- function(key) sm[get("key") == key, value]
+ctx <- function(id) ctx_dt[get("id") == id, value]
+eff <- function(slug, role, what = "estimate") {
+  x <- hl[get("slug") == slug & get("role") == role][[what]][1]
+  formatC(x, format = "f", digits = 2)
+}
+n_theories <- nrow(vol)
+least <- vol[tier == "Least researched"]
+max_least_rcts <- least[, max(rcts)]
+pulled <- s("pulled")
+```
+
+## Introduction
+
+A counselor in training meets more than a century of theory at once. Psychoanalysis, Jungian analytical psychology, Adlerian therapy, and person-centered therapy are taught alongside cognitive behavioral therapy (CBT), dialectical behavior therapy (DBT), acceptance and commitment therapy (ACT), solution-focused brief therapy (SFBT), and narrative therapy, often as if they stood on equal footing. They do not, at least not in the research literature. Some have thousands of randomized trials behind them; others have a handful or none.
+
+That imbalance raises three questions that this paper takes up in turn. First, where did today's theories come from, and which older ideas do they carry forward? Second, which theories are most and least studied, measured by publications, randomized trials, and registered trials, and how has that changed over time? Third, what separated the heavily studied theories from the rest, and does more research mean better outcomes?
+
+The paper does not rank therapies by effect size. Effect sizes from different meta-analyses answer different questions: a CBT trial against a waitlist and a DBT trial against usual care for self-harm are not on the same scale, and waitlist comparisons make every therapy look stronger. Each estimate below is reported with its comparator and population, and theories without controlled evidence are described as untested rather than ineffective.
+
+## Methods
+
+### Theories and searches
+
+The `r n_theories` theories span the main families taught in counseling programs: psychodynamic (psychoanalysis and psychodynamic therapy, Jungian, Adlerian), humanistic (person-centered, Gestalt, existential, emotion-focused), behavioral and cognitive-behavioral (behavior therapy, rational emotive behavior therapy, CBT), the "third wave" (DBT, ACT, mindfulness-based cognitive therapy, schema therapy), postmodern (SFBT, narrative therapy), and others with large or distinctive research footprints (interpersonal psychotherapy, motivational interviewing, EMDR, reality therapy, Bowen family systems therapy).
+
+Research volume was measured with three counts, all pulled on `r pulled` by a script in the repository (`analysis/pull_counts.R`):
+
+- **Publications**: PubMed records whose title or abstract names the therapy, all years and by publication year.
+- **Randomized trials**: the same search limited to the PubMed publication type *Randomized Controlled Trial*.
+- **Registered studies**: ClinicalTrials.gov records naming the therapy as an intervention, all years and by study start year.
+
+Every search used title and abstract terms rather than subject headings, so that each theory was searched the same way: several of these therapies have no Medical Subject Heading, and the heading for CBT nests DBT and ACT beneath it. Search strings are listed in `data/queries.csv`. Two were adjusted after checking: "reality therapy" excludes "virtual reality", which otherwise matched about half of PubMed's hits and nearly all of the registry's, and "narrative therapy" is searched as a phrase so that narrative exposure therapy, a separate trauma treatment, is not counted. A record can match more than one therapy, so counts overlap and are never summed across theories. Theories were divided into thirds by publication count: most researched, middle, and least researched.
+
+### Literature
+
+For each theory, the strongest available meta-analyses were located in PubMed and checked against the source. Each figure in this paper is stored in `data/literature/` with the sentence from the source that contains it. Where several estimates existed, one comparison against a control condition was chosen, plus one against another active therapy where available (`data/literature/headline.csv` records each choice and why). Estimates are oriented so that a positive value favors the therapy; where a source reported improvement as a negative number, the sign was flipped and this is noted. Founding works and dates, surveys of practitioners' theoretical orientations, common-factors meta-analyses, and the milestones of the evidence-based practice movement were gathered and checked the same way.
+
+### What the numbers can and cannot say
+
+Publication counts measure attention, not effectiveness. A therapy can be studied heavily because it is easy to study, well funded, or fashionable, and a therapy can be effective without having been tested. The counts also reflect what PubMed indexes: much of the Jungian, Adlerian, and Gestalt literature appears in books and specialist journals outside its coverage, so their footprint here is a floor. The analysis is descriptive throughout.
+
+## Roots
+
+```{r}
+#| label: tbl-lineage
+#| tbl-cap: "Founding works and lineage. Years are first publication of the founding work; *draws from* lists the theories each built on directly."
+name_of <- setNames(vol$theory, vol$slug)
+lin_tbl <- lin[order(year)][, .(
+  Year = year, Theory = theory, Founders = founders,
+  `Founding work` = founding_work,
+  `Draws from` = vapply(strsplit(draws_from, ";"), function(x) paste(name_of[x[x != ""]], collapse = "; "), "")
+)]
+knitr::kable(lin_tbl)
+```
+
+The family tree in @tbl-lineage starts in Vienna. Breuer and Freud's *Studies on Hysteria* [@breuer1895studien] and Freud's *Interpretation of Dreams* [@freud1899traumdeutung] established the idea that symptoms carry meaning and that talking about them can relieve them. Within a generation, Freud's two most prominent collaborators broke away. In 1912, Jung published the work that ended their alliance [@jung1912wandlungen] and Adler published *The Neurotic Constitution* [@adler1912nervosen], replacing Freud's drives with social striving and the sense of inferiority. After the Second World War, Frankl's logotherapy added the search for meaning [@frankl1946arztliche].
+
+The middle of the century brought two reactions against psychoanalysis. The humanistic reaction put the client's own experience at the center: Rogers's *Counseling and Psychotherapy* [@rogers1942counseling] introduced the nondirective, later person-centered, approach, and *Gestalt Therapy* [@perls1951gestalt] turned attention to present-moment awareness. The behavioral reaction turned to learning theory: Wolpe's reciprocal inhibition and systematic desensitization [@wolpe1958psychotherapy] made the treatment of fear something that could be specified, timed, and measured.
+
+Cognitive therapies joined the two currents. Ellis, trained as a psychoanalyst, began rational therapy in 1955 and published it in 1958 [@ellis1958rational]; Beck, also psychoanalytically trained, described the distorted thinking of depression in 1963 [@beck1963thinking]. Their work and behavior therapy converged into CBT. From CBT came the "third wave" of the 1990s and 2000s, which added acceptance, mindfulness, and emotion to cognitive and behavioral technique: schema therapy [@young1990cognitive], DBT [@linehan1993cognitive], ACT [@hayes1999acceptance], and mindfulness-based cognitive therapy [@segal2002mindfulness].
+
+Other lines branched off separately. Interpersonal psychotherapy [@klerman1984interpersonal] drew on psychodynamic and attachment ideas but was written as a time-limited manual for depression trials. Motivational interviewing [@miller1983motivational] combined Rogers's client-centered stance with behavioral research on drinking. EMDR [@shapiro1989movement] was framed against systematic desensitization. Emotion-focused therapy [@greenberg1988emotionally] carried person-centered and Gestalt work into the research era. The postmodern therapies came from family therapy and social constructionism rather than from psychoanalysis or behaviorism: SFBT grew from the brief therapy tradition [@shazer1986brief], and narrative therapy drew on Foucault and Bateson [@white1990narrative]. Glasser's reality therapy [@glasser1965reality] and Bowen's family systems theory [@bowen1978family] round out the set.
+
+## Reach
+
+```{r}
+#| label: tbl-volume
+#| tbl-cap: "Research volume by theory, from PubMed and ClinicalTrials.gov. RCT share is randomized trials as a percentage of all indexed publications. Growth compares publications in 2015 to 2024 with 2000 to 2009."
+knitr::kable(vol[order(rank), .(
+  Theory = theory, Founded = founded, Publications = fmt(records), RCTs = fmt(rcts),
+  `RCT share (%)` = rct_share, `Registered studies` = fmt(ct_studies),
+  `Growth (x)` = growth, Tier = tier)])
+```
+
+```{r}
+#| label: reach-numbers
+top <- vol[order(rank)][1:3]
+cbt_share_100k <- yr[slug == "cbt" & year == 2024, per_100k]
+cbt_share_2000 <- yr[slug == "cbt" & year == 2000, per_100k]
+second_rcts <- vol[slug != "cbt"][order(-rcts)][1]
+second_ct <- vol[slug != "cbt"][order(-ct_studies)][1]
+```
+
+@tbl-volume shows how lopsided the literature is. CBT has `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials; the next most-trialed theory, `r tolower(second_rcts$theory)`, has `r fmt(second_rcts$rcts)`. CBT's share of everything PubMed indexes rose from `r cbt_share_2000` to `r cbt_share_100k` records per 100,000 between 2000 and 2024. The registry shows the same picture going forward: `r fmt(v("cbt", "ct_studies"))` registered studies name CBT as an intervention, about `r round(v("cbt", "ct_studies") / second_ct$ct_studies)` times as many as the next theory, `r tolower(second_ct$theory)` (`r fmt(second_ct$ct_studies)`).
+
+The least-researched third is made up of `r paste(least[order(records), theory], collapse = ", ")`. Most are older than CBT. Jungian therapy has `r fmt(v("jungian", "records"))` indexed publications but `r v("jungian", "rcts")` randomized trials, an RCT share of `r v("jungian", "rct_share")`%; Bowen family systems therapy has `r v("bowen", "rcts")`.
+
+Age did not predict research volume. Across the `r n_theories` theories, the rank correlation between founding year and publication count was ρ = `r s("rho_founded_records")`, and between founding year and the share of publications that are randomized trials, ρ = `r s("rho_founded_rct_share")`. With `r n_theories` theories these are descriptions, not tests, but they make the point visible in @tbl-volume: ACT and DBT, both from the 1990s, outrank Jungian, Adlerian, and Gestalt therapy, which had an 80-year head start.
+
+## Evidence
+
+```{r}
+#| label: tbl-effects
+#| tbl-cap: "Headline effect sizes. Positive values favor the therapy. Comparators differ, so values should not be ranked against each other. Ratio estimates (hazard ratios) are below 1 when the therapy reduces risk."
+fmt_ci <- function(lo, hi) fifelse(is.na(lo) | is.na(hi), "not reported", sprintf("%.2f to %.2f", lo, hi))
+eff_tbl <- hl[order(match(slug, vol[order(rank), slug]), role)][, .(
+  Theory = theory,
+  Comparison = fcase(role == "vs_control", "vs control", role == "vs_active", "vs other therapy",
+                     role == "ratio", "relapse (hazard ratio)", role == "uncontrolled", "uncontrolled pre-post",
+                     default = "no pooled estimate"),
+  Estimate = fifelse(is.na(estimate), "–", sprintf("%.2f", estimate)),
+  `95% CI` = fifelse(is.na(estimate), "–", fmt_ci(ci_low, ci_high)),
+  Condition = condition, Comparator = comparator
+)]
+knitr::kable(eff_tbl)
+```
+
+@tbl-effects reports one or two estimates per theory. Against control conditions, most well-studied therapies show moderate effects. CBT for depression reached g = `r eff("cbt", "vs_control")` across 409 trials [@cuijpers2023cognitive]; short-term psychodynamic therapy for depression, d = `r eff("psychodynamic", "vs_control")` in pooled patient-level data [@wienicke2023efficacy]; interpersonal psychotherapy, g = `r eff("ipt", "vs_control")` [@cuijpers2016interpersonal]; person-centered and nondirective supportive therapy, g = `r eff("person_centered", "vs_control")` [@cuijpers2024directive]; ACT for depressive symptoms, SMD = `r eff("act", "vs_control")` [@bai2020acceptance]; and behavioral activation, SMD = `r eff("behavior", "vs_control")` [@cuijpers2026behavioral]. DBT reduced self-harm in borderline personality disorder compared with usual care (SMD `r eff("dbt", "vs_control")`, low-certainty evidence) [@storebo2020psychological], and mindfulness-based cognitive therapy cut the risk of depressive relapse (hazard ratio `r eff("mbct", "ratio")`) [@kuyken2016efficacy]. Motivational interviewing reduced substance use against no intervention (SMD `r eff("mi", "vs_control")`), an effect that faded at follow-up [@schwenker2023motivational].
+
+The comparisons between active therapies tell a different story. CBT outperformed other psychotherapies for depression by g = `r eff("cbt", "vs_active")`, a difference that disappeared in most sensitivity analyses [@cuijpers2023cognitive]. Psychodynamic therapy met a preset equivalence margin against established treatments [@steinert2017psychodynamic]. Interpersonal psychotherapy and other psychological treatments for depression differed by d = `r eff("ipt", "vs_active")` [@cuijpers2011interpersonal], motivational interviewing and other active interventions by SMD = `r eff("mi", "vs_active")` [@schwenker2023motivational], and EMDR and trauma-focused CBT for PTSD by SMD = `r eff("emdr", "vs_active")`, with an interval spanning zero [@simpson2025clinical].
+
+For the least-researched theories, the evidence is of a different kind. The review of Jungian therapy outcomes describes naturalistic and retrospective studies with no randomized trials; its largest effect is a within-group change, not a comparison with a control group [@roesler2013evidence]. Gestalt therapy's outcome literature consists mostly of pre-post designs [@raffagnino2019gestalt]. No meta-analysis was found for Adlerian therapy, reality therapy, or Bowen family systems therapy, and the one pooled estimate labeled "narrative" mixes narrative nursing and narrative medicine with White and Epston's approach, so it does not measure narrative therapy itself.
+
+## Practice
+
+```{r}
+#| label: tbl-orientation
+#| tbl-cap: "Primary theoretical orientation in three surveys. Samples differ: clinical psychologists (APA Division 12), psychotherapy-focused psychologists (APA Division 29), and university counseling center counselors."
+orient <- ctx_dt[id %in% c("c00","c01","c02","c03","c15","c16","c17","c24","c25","c26","c27","c29")]
+orient[, Survey := fcase(grepl("Div. 12", item), "Clinical psychologists, 2010",
+                         grepl("Div. 29", item), "Psychotherapy psychologists, 2012",
+                         default = "University counseling center counselors")]
+orient[, Orientation := sub(".*: ", "", item)]
+knitr::kable(orient[, .(Survey, Orientation, `Percent` = value, Sample = k_or_sample)])
+```
+
+What practitioners say they use does not track the research literature exactly (@tbl-orientation). Among clinical psychologists in 2010, a cognitive orientation was the most common at `r ctx("c00")`%, followed by eclectic or integrative at `r ctx("c01")`% and psychodynamic at `r ctx("c02")`% [@norcross2012clinical]. That was the first survey in a 50-year series in which cognitive led; in 1973 it was `r ctx("c12")`%. Among psychotherapy-focused psychologists surveyed two years later, psychodynamic led at `r ctx("c15")`% [@norcross2013psychologists]. Among university counseling center counselors, cognitive behavioral and REBT approaches led at `r ctx("c24")`%, followed by integrative (`r ctx("c25")`%), person-centered (`r ctx("c26")`%), and mindfulness-based approaches including ACT and DBT (`r ctx("c27")`%) [@newhart2021survey]. In a large multidisciplinary sample, only `r ctx("c23")`% of therapists reported using a single orientation [@cook2010what]. In practice, most clinicians combine theories.
+
+## What separated them
+
+The theories that dominate the research literature share a form more than a lineage. In 1995 a task force of the American Psychological Association's Division of Clinical Psychology listed treatments it judged empirically validated, and in 1998 Chambless and Hollon set the criteria that followed: a treatment counted as efficacious when randomized trials, conducted with a treatment manual and a defined population, showed it outperformed a control or matched an established treatment, with replication by independent teams [@chambless1998defining]. Treatments that met those criteria were typically brief, problem-focused, and skill-building [@chambless2001empirically], and treatment manuals made it possible to say that a named therapy, rather than a therapist, had been tested [@wilson1998manual; @addis1997evaluating]. By the early 2000s about `r ctx("c66")` manualized treatments had been judged empirically supported [@beutler2002isnt]. The 2006 American Psychological Association policy on evidence-based practice broadened the definition to include clinical expertise and patient characteristics [@apa2006evidence], but the trial-based standard had already shaped what was funded, taught, and recommended in guidelines.
+
+That standard fits some theories better than others. CBT, behavioral activation, interpersonal psychotherapy, and the third-wave therapies were built, or rebuilt, as time-limited manuals for specific diagnoses. Jungian and long-term psychodynamic therapy aim at personality change over years, Adlerian and Gestalt therapy were developed in clinical and training communities rather than research programs, and narrative and solution-focused therapy grew from a constructionist tradition that was skeptical of diagnosis-based outcome measurement. The difference in @tbl-volume is largely a difference in how well each theory's goals and format fit the randomized trial, not a verdict on whether the theory helps people.
+
+The common-factors evidence points the same way. Across 295 studies, the quality of the therapeutic alliance correlated with outcome at r = `r ctx("c49")` [@fluckiger2018alliance], and therapist empathy at r = `r ctx("c51")` [@elliott2018therapist]. Around `r ctx("c52")`% of the variance in outcomes is attributable to which therapist a client sees [@johns2019systematic]. An early meta-analysis comparing bona fide therapies found that true differences were at most about d = `r ctx("c56")` [@wampold1997metaanalysis]. The debate is not settled: CBT has shown advantages over psychodynamic therapy for anxiety and depression in some analyses [@tolin2010cognitivebehavioral], and reanalyses dispute how large those advantages are [@baardseth2013cognitive]. Both sides agree that the differences between well-delivered therapies are small next to the difference between therapy and no therapy.
+
+## Limitations
+
+This is a descriptive review by a single author, not a systematic review. Searches used titles and abstracts in two databases, so they miss work in books and non-indexed journals, which matters most for the older psychodynamic and humanistic theories; the PubMed counts for those theories are a floor. Search terms can still over- or under-match despite the checks described above. Effect sizes were taken from published meta-analyses, which differ in populations, comparators, outcomes, and risk of bias, and several report no confidence interval in the available text. Practitioner surveys mostly sample psychologists; surveys of licensed professional counselors are few and small. Counts change as the databases grow; all were pulled on `r pulled`.
+
+## Conclusion
+
+Over a century, counseling theory branched from psychoanalysis into humanistic, behavioral, cognitive, and postmodern lines, and the research literature followed some branches far more than others. CBT and its descendants dominate publications, randomized trials, and trial registries, not because they are older, but because they were built to be tested in the way the field came to require. The least-studied theories, among them Jungian, Adlerian, Gestalt, and Bowen therapy, have too few controlled trials to say how well they work. That is a gap in the evidence, not evidence of failure. Where theories have been compared head to head, the differences are small, and the relationship between client and counselor predicts outcome across all of them. For counselors, the practical reading is that evidence should guide the choice of approach for a given problem, and that the alliance deserves the same attention as the model.
+
+## References
+
+::: {#refs}
+:::

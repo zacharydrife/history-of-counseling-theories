@@ -1,0 +1,5 @@
+_output/
+.quarto/
+.DS_Store
+.Rhistory
+data/raw/pull.out

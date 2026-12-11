@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "History of Counseling Theories: Roots, Reach, and Current Evidence"
+type: software
+authors:
+  - family-names: Rife
+    given-names: Zachary D.
+    orcid: "https://orcid.org/0009-0002-1156-7064"
+license: CC-BY-4.0
+repository-code: "https://github.com/zacharydrife/history-of-counseling-theories"
+keywords:
+  - counseling theories
+  - psychotherapy research
+  - history of psychotherapy
+  - meta-analysis
+  - evidence-based practice
+  - PubMed
+  - ClinicalTrials.gov
