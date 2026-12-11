@@ -375,7 +375,7 @@ def top_pill(t):
 '''
 
 
-NAV = ["Summary", "Lineage", "Reach", "Evidence", "Why", "Limits", "Reproduce"]
+NAV = ["Summary", "Lineage", "Reach", "Evidence", "Why", "Limits", "Reproduce", "References"]
 
 
 def main():

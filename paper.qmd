@@ -5,9 +5,11 @@ author:
     orcid: 0009-0002-1156-7064
 date: last-modified
 bibliography: references.bib
-csl: https://www.zotero.org/styles/apa
+csl: apa.csl
 abstract: |
   `r source("analysis/paper_setup.R"); ""`Counseling theories differ enormously in how much they have been studied, and that difference is easy to mistake for a difference in how well they work. This paper traces `r n_theories` theories from their founding works, measures how much research each has produced, and sets the result beside the best available effect sizes. Publication and trial counts were drawn from PubMed and ClinicalTrials.gov with reproducible title-and-abstract searches; effect sizes, practitioner surveys, and common-factors findings were taken from published meta-analyses and checked against their sources. Cognitive behavioral therapy dominates on every measure: `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials, `r s("cbt_rcts_times_next_highest")` times as many trials as any other theory. At the other end, Jungian, Adlerian, Gestalt, and Bowen family systems therapy each have `r max(sparse$rcts)` or fewer indexed randomized trials. A theory's age did little to predict its research volume (ρ = `r r2("rho_founded_records")`), though newer theories put a larger share of their output into randomized trials (ρ = `r r2("rho_founded_rct_share")`). What separated the research-heavy theories was a testing culture: brief, manualized, problem-focused treatments fit the randomized trial and, after the 1990s, the criteria for empirically supported treatment. Yet where theories have been compared directly, differences are small (CBT versus other psychotherapies for depression, g = `r eff("cbt", "vs_active")`), and factors shared by all approaches, such as the therapeutic alliance (r = `r ctx("c49")`), predict outcome across them. A theory with little research is untested, not disproven.
+nocite: |
+  `r nocite`
 ---
 
 ```{r}
@@ -29,7 +31,7 @@ The paper does not rank therapies by effect size. Effect sizes from different me
 
 The `r n_theories` theories span the main families taught in counseling programs: psychodynamic (psychoanalysis and psychodynamic therapy, Jungian, Adlerian), humanistic (person-centered, Gestalt, existential, emotion-focused), behavioral and cognitive-behavioral (behavior therapy, rational emotive behavior therapy, CBT), the "third wave" (DBT, ACT, mindfulness-based cognitive therapy, schema therapy), postmodern (SFBT, narrative therapy), and others with large or distinctive research footprints (interpersonal psychotherapy, motivational interviewing, EMDR, reality therapy, Bowen family systems therapy).
 
-Research volume was measured with three counts, all pulled on `r pulled` by a script in the repository (`analysis/pull_counts.R`):
+Research volume was measured with three counts, all pulled on `r pulled` from PubMed [@nlm_pubmed] and ClinicalTrials.gov [@nlm_clinicaltrials] by a script in the repository (`analysis/pull_counts.R`):
 
 - **Publications**: PubMed records whose title or abstract names the therapy, all years and by publication year.
 - **Randomized trials**: the same search limited to the PubMed publication type *Randomized Controlled Trial*.
@@ -54,12 +56,13 @@ name_of <- setNames(vol$theory, vol$slug)
 lin_tbl <- lin[order(year)][, .(
   Year = year, Theory = theory, Founders = founders,
   `Founding work` = founding_work,
-  `Draws from` = vapply(strsplit(draws_from, ";"), function(x) paste(name_of[x[x != ""]], collapse = "; "), "")
+  `Draws from` = vapply(strsplit(draws_from, ";"), function(x) paste(name_of[x[x != ""]], collapse = "; "), ""),
+  Source = cite_cell(key)
 )]
 knitr::kable(lin_tbl)
 ```
 
-The family tree in @tbl-lineage starts in Vienna. Breuer and Freud's *Studies on Hysteria* [@breuer1895studien] and Freud's *Interpretation of Dreams* [@freud1899traumdeutung] established the idea that symptoms carry meaning and that talking about them can relieve them. Within a generation, Freud's two most prominent collaborators broke away. In 1912, Jung published the work that ended their alliance [@jung1912wandlungen] and Adler published *The Neurotic Constitution* [@adler1912nervosen], replacing Freud's drives with social striving and the sense of inferiority. After the Second World War, Frankl's logotherapy added the search for meaning [@frankl1946arztliche].
+The family tree in @tbl-lineage starts in Vienna. Breuer and Freud's *Studies on Hysteria* [@breuer1895studien] and Freud's *Interpretation of Dreams* [@freud1900traumdeutung] established the idea that symptoms carry meaning and that talking about them can relieve them. Within a generation, Freud's two most prominent collaborators broke away. In 1912, Jung published the work that ended their alliance [@jung1912wandlungen] and Adler published *The Neurotic Constitution* [@adler1912nervosen], replacing Freud's drives with social striving and the sense of inferiority. After the Second World War, Frankl's logotherapy added the search for meaning [@frankl1946arztliche].
 
 The middle of the century brought two reactions against psychoanalysis. The humanistic reaction put the client's own experience at the center: Rogers's *Counseling and Psychotherapy* [@rogers1942counseling] introduced the nondirective, later person-centered, approach, and *Gestalt Therapy* [@perls1951gestalt] turned attention to present-moment awareness. The behavioral reaction turned to learning theory: Wolpe's reciprocal inhibition and systematic desensitization [@wolpe1958psychotherapy] made the treatment of fear something that could be specified, timed, and measured.
 
@@ -71,7 +74,7 @@ Other lines branched off separately. Interpersonal psychotherapy [@klerman1984in
 
 ```{r}
 #| label: tbl-volume
-#| tbl-cap: "Research volume by theory, from PubMed and ClinicalTrials.gov. RCT share is randomized trials as a percentage of all indexed publications. Growth compares publications in 2015 to 2024 with 2000 to 2009."
+#| tbl-cap: "Research volume by theory, from PubMed and ClinicalTrials.gov [@nlm_pubmed; @nlm_clinicaltrials]. RCT share is randomized trials as a percentage of all indexed publications. Growth compares publications in 2015 to 2024 with 2000 to 2009."
 knitr::kable(vol[order(rank), .(
   Theory = theory, Founded = founded, Publications = fmt(records), RCTs = fmt(rcts),
   `RCT share (%)` = rct_share, `Registered studies` = fmt(ct_studies),
@@ -106,7 +109,8 @@ eff_tbl <- hl[order(match(slug, vol[order(rank), slug]), role)][, .(
                      default = "no pooled estimate"),
   Estimate = fifelse(is.na(estimate), "–", sprintf("%.2f", estimate)),
   `95% CI` = fifelse(is.na(estimate), "–", fmt_ci(ci_low, ci_high)),
-  Condition = condition, Comparator = comparator
+  Condition = condition, Comparator = comparator,
+  Source = cite_cell(key)
 )]
 knitr::kable(eff_tbl)
 ```
