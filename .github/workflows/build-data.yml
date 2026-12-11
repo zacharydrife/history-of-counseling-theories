@@ -1,0 +1,41 @@
+name: Pull counts and build results
+
+# Runs the full data pull (about an hour, rate-limited) and the results tables in the
+# cloud, then commits data/raw/ and results/. Start it with:
+#   gh workflow run build-data.yml --ref main
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - name: Install R packages
+        run: Rscript -e 'install.packages(c("data.table", "jsonlite"))'
+
+      - name: Pull PubMed and ClinicalTrials.gov counts
+        run: Rscript analysis/pull_counts.R
+
+      - name: Build results tables
+        # Keep the pulled data even if this step fails, so nothing is lost.
+        continue-on-error: true
+        run: Rscript analysis/summarize.R
+
+      - name: Commit data and results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git add data/raw results
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -m "Add pulled counts and results tables ($(date -u +%Y-%m-%d))"
+          git push
