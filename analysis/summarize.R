@@ -90,7 +90,7 @@ headline <- merge(q, headline, by = "slug")
 fwrite(headline, "results/headline_effects.csv")
 
 level_rank <- c(controlled_meta = 3, uncontrolled = 2, none = 1)
-best <- headline[, .(evidence = names(level_rank)[which.max(level_rank[evidence_level])]), by = slug]
+best <- headline[, .(evidence = evidence_level[which.max(level_rank[evidence_level])]), by = slug]
 vol <- merge(vol, best, by = "slug", all.x = TRUE)
 fwrite(vol[order(rank)], "results/research_volume.csv")
 
@@ -107,11 +107,12 @@ fwrite(ctx[topic == "milestone"][order(as.integer(substr(year, 1, 4)))], "result
 rho <- vol[!is.na(founded), cor(founded, records, method = "spearman")]
 rho_share <- vol[!is.na(founded) & rcts > 0, cor(founded, rct_share, method = "spearman")]
 summary <- data.table(
-  key = c("pulled", "n_theories", "cbt_records", "cbt_rcts", "cbt_rcts_times_next_highest",
+  item = c("pulled", "n_theories", "cbt_records", "cbt_rcts", "cbt_rcts_times_next_highest",
           "rho_founded_records", "rho_founded_rct_share", "n_controlled", "n_uncontrolled_or_none"),
   value = c(pulled, n, vol[slug == "cbt", records], vol[slug == "cbt", rcts],
             round(vol[slug == "cbt", rcts] / vol[slug != "cbt", max(rcts)], 1),
             round(rho, 2), round(rho_share, 2),
             vol[evidence == "controlled_meta", .N], vol[evidence != "controlled_meta", .N]))
+setnames(summary, "item", "key")  # data.table(key = ) would set a sort key, not a column
 fwrite(summary, "results/summary.csv")
 message("results written; data pulled ", pulled)

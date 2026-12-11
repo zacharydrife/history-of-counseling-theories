@@ -9,14 +9,14 @@ emdr,EMDR,Other evidence-based,1486,165,155,149,1989,920,181,102,1989,11.1,5.1,7
 ipt,Interpersonal psychotherapy,Other evidence-based,1194,362,170,167,1975,576,304,172,1984,30.3,1.9,8,Middle,controlled_meta
 mbct,Mindfulness-based cognitive therapy,Third wave,1133,288,268,260,1999,860,56,228,2002,25.4,15.4,9,Middle,controlled_meta
 sfbt,Solution-focused brief therapy,Postmodern,724,112,80,79,1989,445,103,81,1986,15.5,4.3,10,Middle,controlled_meta
-jungian,Jungian analytical psychology,Psychodynamic,564,3,4,4,1951,188,113,2,1912,0.5,1.7,11,Middle,controlled_meta
+jungian,Jungian analytical psychology,Psychodynamic,564,3,4,4,1951,188,113,2,1912,0.5,1.7,11,Middle,uncontrolled
 schema,Schema therapy,Third wave,561,68,37,35,1998,408,39,43,1990,12.1,10.5,12,Middle,controlled_meta
 rebt,Rational emotive behavior therapy,Cognitive-behavioral,378,81,29,29,1965,213,35,67,1955,21.4,6.1,13,Middle,controlled_meta
-narrative,Narrative therapy,Postmodern,349,41,46,45,1994,223,32,27,1990,11.7,7,14,Middle,controlled_meta
-reality,Reality therapy and choice theory,Other,336,13,4,4,1971,180,59,8,1965,3.9,3.1,15,Least researched,controlled_meta
+narrative,Narrative therapy,Postmodern,349,41,46,45,1994,223,32,27,1990,11.7,7,14,Middle,none
+reality,Reality therapy and choice theory,Other,336,13,4,4,1971,180,59,8,1965,3.9,3.1,15,Least researched,none
 emotion_focused,Emotion-focused therapy,Humanistic,335,43,32,30,1993,229,40,20,1988,12.8,5.7,16,Least researched,controlled_meta
 person_centered,Person-centered therapy,Humanistic,296,38,27,27,1951,151,37,21,1942,12.8,4.1,17,Least researched,controlled_meta
 existential,Existential therapy and logotherapy,Humanistic,293,22,25,22,1952,122,43,15,1946,7.5,2.8,18,Least researched,controlled_meta
-adlerian,Adlerian therapy,Psychodynamic,128,2,2,2,1950,15,10,1,1912,1.6,1.5,19,Least researched,controlled_meta
-gestalt,Gestalt therapy,Humanistic,115,6,3,2,1971,36,11,4,1951,5.2,3.3,20,Least researched,controlled_meta
-bowen,Bowen family systems therapy,Family systems,103,1,0,0,1976,53,16,2,1978,1,3.3,21,Least researched,controlled_meta
+adlerian,Adlerian therapy,Psychodynamic,128,2,2,2,1950,15,10,1,1912,1.6,1.5,19,Least researched,none
+gestalt,Gestalt therapy,Humanistic,115,6,3,2,1971,36,11,4,1951,5.2,3.3,20,Least researched,none
+bowen,Bowen family systems therapy,Family systems,103,1,0,0,1976,53,16,2,1978,1,3.3,21,Least researched,none

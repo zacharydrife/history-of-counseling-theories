@@ -7,32 +7,12 @@ date: last-modified
 bibliography: references.bib
 csl: https://www.zotero.org/styles/apa
 abstract: |
-  Counseling theories differ enormously in how much they have been studied, and that difference is easy to mistake for a difference in how well they work. This paper traces `r n_theories` theories from their founding works, measures how much research each has produced, and sets the result beside the best available effect sizes. Publication and trial counts were drawn from PubMed and ClinicalTrials.gov with reproducible title-and-abstract searches; effect sizes, practitioner surveys, and common-factors findings were taken from published meta-analyses and checked against their sources. Cognitive behavioral therapy dominates on every measure: `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials, `r s("cbt_rcts_times_next_highest")` times as many trials as any other theory. At the other end, Jungian, Adlerian, Gestalt, and Bowen family systems therapy each have fewer than `r max_least_rcts + 1` indexed randomized trials. A theory's age did not predict its research volume: the oldest and newest theories appear at both ends. What separated the research-heavy theories was a testing culture: brief, manualized, problem-focused treatments fit the randomized trial and, after the 1990s, the criteria for empirically supported treatment. Yet where theories have been compared directly, differences are small (CBT versus other psychotherapies for depression, g = `r eff("cbt", "vs_active")`), and factors shared by all approaches, such as the therapeutic alliance (r = `r ctx("c49")`), predict outcome across them. A theory with little research is untested, not disproven.
+  `r source("analysis/paper_setup.R"); ""`Counseling theories differ enormously in how much they have been studied, and that difference is easy to mistake for a difference in how well they work. This paper traces `r n_theories` theories from their founding works, measures how much research each has produced, and sets the result beside the best available effect sizes. Publication and trial counts were drawn from PubMed and ClinicalTrials.gov with reproducible title-and-abstract searches; effect sizes, practitioner surveys, and common-factors findings were taken from published meta-analyses and checked against their sources. Cognitive behavioral therapy dominates on every measure: `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials, `r s("cbt_rcts_times_next_highest")` times as many trials as any other theory. At the other end, Jungian, Adlerian, Gestalt, and Bowen family systems therapy each have `r max(sparse$rcts)` or fewer indexed randomized trials. A theory's age did little to predict its research volume (ρ = `r r2("rho_founded_records")`), though newer theories put a larger share of their output into randomized trials (ρ = `r r2("rho_founded_rct_share")`). What separated the research-heavy theories was a testing culture: brief, manualized, problem-focused treatments fit the randomized trial and, after the 1990s, the criteria for empirically supported treatment. Yet where theories have been compared directly, differences are small (CBT versus other psychotherapies for depression, g = `r eff("cbt", "vs_active")`), and factors shared by all approaches, such as the therapeutic alliance (r = `r ctx("c49")`), predict outcome across them. A theory with little research is untested, not disproven.
 ---
 
 ```{r}
 #| label: setup
-library(data.table)
-res <- function(f) fread(file.path("results", f))
-vol <- res("research_volume.csv")
-yr <- res("yearly.csv")
-hl <- res("headline_effects.csv")
-lin <- res("lineage.csv")
-sm <- res("summary.csv")
-ctx_dt <- fread("data/literature/context.csv")
-
-fmt <- function(x) format(x, big.mark = ",", scientific = FALSE)
-v <- function(slug, col) vol[get("slug") == slug][[col]]
-s <- function(key) sm[get("key") == key, value]
-ctx <- function(id) ctx_dt[get("id") == id, value]
-eff <- function(slug, role, what = "estimate") {
-  x <- hl[get("slug") == slug & get("role") == role][[what]][1]
-  formatC(x, format = "f", digits = 2)
-}
-n_theories <- nrow(vol)
-least <- vol[tier == "Least researched"]
-max_least_rcts <- least[, max(rcts)]
-pulled <- s("pulled")
+source("analysis/paper_setup.R")
 ```
 
 ## Introduction
@@ -107,11 +87,11 @@ second_rcts <- vol[slug != "cbt"][order(-rcts)][1]
 second_ct <- vol[slug != "cbt"][order(-ct_studies)][1]
 ```
 
-@tbl-volume shows how lopsided the literature is. CBT has `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials; the next most-trialed theory, `r tolower(second_rcts$theory)`, has `r fmt(second_rcts$rcts)`. CBT's share of everything PubMed indexes rose from `r cbt_share_2000` to `r cbt_share_100k` records per 100,000 between 2000 and 2024. The registry shows the same picture going forward: `r fmt(v("cbt", "ct_studies"))` registered studies name CBT as an intervention, about `r round(v("cbt", "ct_studies") / second_ct$ct_studies)` times as many as the next theory, `r tolower(second_ct$theory)` (`r fmt(second_ct$ct_studies)`).
+@tbl-volume shows how lopsided the literature is. CBT has `r fmt(v("cbt", "records"))` indexed publications and `r fmt(v("cbt", "rcts"))` randomized trials; the next most-trialed theory, `r tolower(second_rcts$theory)`, has `r fmt(second_rcts$rcts)`. CBT's share of everything PubMed indexes rose from `r round(cbt_share_2000)` to `r round(cbt_share_100k)` records per 100,000 between 2000 and 2024. The registry shows the same picture going forward: `r fmt(v("cbt", "ct_studies"))` registered studies name CBT as an intervention, about `r round(v("cbt", "ct_studies") / second_ct$ct_studies)` times as many as the next theory, `r tolower(second_ct$theory)` (`r fmt(second_ct$ct_studies)`).
 
-The least-researched third is made up of `r paste(least[order(records), theory], collapse = ", ")`. Most are older than CBT. Jungian therapy has `r fmt(v("jungian", "records"))` indexed publications but `r v("jungian", "rcts")` randomized trials, an RCT share of `r v("jungian", "rct_share")`%; Bowen family systems therapy has `r v("bowen", "rcts")`.
+The least-researched third is made up of `r and_list(in_text(least[order(records), slug]))`. `r least_older_than_cbt` of the `r n_least_word` are older than CBT. Jungian therapy has `r fmt(v("jungian", "records"))` indexed publications but `r v("jungian", "rcts")` randomized trials, an RCT share of `r v("jungian", "rct_share")`%; Bowen family systems therapy has `r v("bowen", "rcts")`.
 
-Age did not predict research volume. Across the `r n_theories` theories, the rank correlation between founding year and publication count was ρ = `r s("rho_founded_records")`, and between founding year and the share of publications that are randomized trials, ρ = `r s("rho_founded_rct_share")`. With `r n_theories` theories these are descriptions, not tests, but they make the point visible in @tbl-volume: ACT and DBT, both from the 1990s, outrank Jungian, Adlerian, and Gestalt therapy, which had an 80-year head start.
+Age did little to predict how much a theory was studied. Across the `r n_theories` theories, the rank correlation between founding year and publication count was ρ = `r r2("rho_founded_records")`. Age did track how a theory was studied: newer theories put a larger share of their publications into randomized trials (ρ = `r r2("rho_founded_rct_share")`). With `r n_theories` theories these are descriptions, not tests, but both show in @tbl-volume: DBT and ACT, from `r v("dbt", "founded")` and `r v("act", "founded")`, outrank Jungian and Adlerian therapy, both from `r v("jungian", "founded")`, and Gestalt therapy, from `r v("gestalt", "founded")`, in publications and in trials.
 
 ## Evidence
 
