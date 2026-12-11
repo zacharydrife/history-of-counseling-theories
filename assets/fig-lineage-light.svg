@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="lin-t lin-d">
+  <title id="lin-t">Lineage and reach of 21 counseling theories</title>
+  <desc id="lin-d">Scatter of 21 counseling theories by founding year and PubMed publication count on a log scale, with lines to the theories each drew from. CBT (1963) leads with 53,212 publications; ACT (1999) and DBT (1993) sit above Jungian and Adlerian therapy (1912) and Gestalt therapy (1951). Rank correlation between founding year and publications is 0.23.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="640" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.2s cubic-bezier(.2,.7,.2,1) both; }
+    .fade { animation: fade .8s ease-out both; }
+    .draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.6s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes draw { from { stroke-dashoffset: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="640" fill="url(#bg)"/>
+    <rect width="1200" height="3" fill="url(#acc)"/>
+    <text x="56" y="52" font-size="15" font-weight="600" fill="#0e7490">Lineage and reach</text>
+    <text x="56" y="84" font-size="24" font-weight="700" fill="#0f172a">The oldest theories are not the most studied</text>
+    <text x="56" y="112" font-size="15" fill="#334155">Each dot is a theory, placed at its founding year and its PubMed publication count. Lines run to the theories it drew from.</text>
+    <line x1="110" y1="530.0" x2="1050" y2="530.0" stroke="#e2e8f0"/><text x="96" y="534.0" font-size="12.5" text-anchor="end" fill="#64748b">100</text>
+    <line x1="110" y1="398.6" x2="1050" y2="398.6" stroke="#e2e8f0"/><text x="96" y="402.6" font-size="12.5" text-anchor="end" fill="#64748b">1,000</text>
+    <line x1="110" y1="267.2" x2="1050" y2="267.2" stroke="#e2e8f0"/><text x="96" y="271.2" font-size="12.5" text-anchor="end" fill="#64748b">10,000</text>
+    <text x="188.3" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">1900</text>
+    <text x="345.0" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">1920</text>
+    <text x="501.7" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">1940</text>
+    <text x="658.3" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">1960</text>
+    <text x="815.0" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">1980</text>
+    <text x="971.7" y="556" font-size="12.5" text-anchor="middle" fill="#64748b">2000</text>
+    <text x="56" y="143" font-size="12.5" fill="#64748b">Publications, log scale</text>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C215.8,256.1 215.8,515.9 282.3,515.9" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C215.8,256.1 215.8,431.3 282.3,431.3" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C333.2,256.1 333.2,468.1 517.3,468.1" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C348.9,256.1 348.9,468.7 548.7,468.7" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M282.3,515.9 C415.5,515.9 415.5,468.7 548.7,468.7" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C368.5,256.1 368.5,522.0 587.8,522.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C384.2,256.1 384.2,454.1 619.2,454.1" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C415.5,256.1 415.5,171.9 681.8,171.9" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M642.7,274.9 C662.2,274.9 662.2,171.9 681.8,171.9" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M619.2,454.1 C650.5,454.1 650.5,171.9 681.8,171.9" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C474.2,256.1 474.2,528.3 799.3,528.3" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M517.3,468.1 C677.9,468.1 677.9,288.5 838.5,288.5" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C497.8,256.1 497.8,388.5 846.3,388.5" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M517.3,468.1 C697.5,468.1 697.5,461.0 877.7,461.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M587.8,522.0 C732.8,522.0 732.8,461.0 877.7,461.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M642.7,274.9 C764.1,274.9 764.1,376.0 885.5,376.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M681.8,171.9 C787.6,171.9 787.6,431.6 893.3,431.6" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M149.2,256.1 C521.2,256.1 521.2,431.6 893.3,431.6" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M587.8,522.0 C740.6,522.0 740.6,431.6 893.3,431.6" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M642.7,274.9 C779.8,274.9 779.8,365.8 916.8,365.8" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M681.8,171.9 C799.3,171.9 799.3,365.8 916.8,365.8" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M642.7,274.9 C803.2,274.9 803.2,337.8 963.8,337.8" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M681.8,171.9 C822.8,171.9 822.8,337.8 963.8,337.8" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <path class="draw" pathLength="1" style="animation-delay:.3s" d="M681.8,171.9 C834.6,171.9 834.6,391.5 987.3,391.5" fill="none" stroke="#cbd5e1" stroke-width="1.2" stroke-opacity=".8"/>
+    <g class="fade" style="animation-delay:0.50s">
+      <circle cx="149.2" cy="256.1" r="10" fill="#f8fafc"/>
+      <circle cx="149.2" cy="256.1" r="7" fill="#0891b2"/>
+      <text x="163.2" y="261.1" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">Psychodynamic</text>
+    </g>
+    <g class="fade" style="animation-delay:0.55s">
+      <circle cx="282.3" cy="515.9" r="10" fill="#f8fafc"/>
+      <circle cx="282.3" cy="515.9" r="7" fill="#94a3b8"/>
+      <text x="270.3" y="520.9" font-size="14" font-weight="500" text-anchor="end" fill="#334155">Adlerian</text>
+    </g>
+    <g class="fade" style="animation-delay:0.60s">
+      <circle cx="282.3" cy="431.3" r="10" fill="#f8fafc"/>
+      <circle cx="282.3" cy="431.3" r="7" fill="#9333ea"/>
+      <text x="270.3" y="436.3" font-size="14" font-weight="500" text-anchor="end" fill="#0f172a">Jungian</text>
+    </g>
+    <g class="fade" style="animation-delay:0.65s">
+      <circle cx="517.3" cy="468.1" r="10" fill="#f8fafc"/>
+      <circle cx="517.3" cy="468.1" r="7" fill="#94a3b8"/>
+      <text x="505.3" y="473.1" font-size="14" font-weight="500" text-anchor="end" fill="#334155">Person-centered</text>
+    </g>
+    <g class="fade" style="animation-delay:0.70s">
+      <circle cx="548.7" cy="468.7" r="10" fill="#f8fafc"/>
+      <circle cx="548.7" cy="468.7" r="7" fill="#94a3b8"/>
+      <text x="536.7" y="460.7" font-size="14" font-weight="500" text-anchor="end" fill="#334155">Existential</text>
+    </g>
+    <g class="fade" style="animation-delay:0.75s">
+      <circle cx="587.8" cy="522.0" r="10" fill="#f8fafc"/>
+      <circle cx="587.8" cy="522.0" r="7" fill="#94a3b8"/>
+      <text x="599.8" y="538.0" font-size="14" font-weight="500" text-anchor="start" fill="#334155">Gestalt</text>
+    </g>
+    <g class="fade" style="animation-delay:0.80s">
+      <circle cx="619.2" cy="454.1" r="10" fill="#f8fafc"/>
+      <circle cx="619.2" cy="454.1" r="7" fill="#9333ea"/>
+      <text x="631.2" y="470.1" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">REBT</text>
+    </g>
+    <g class="fade" style="animation-delay:0.85s">
+      <circle cx="642.7" cy="274.9" r="10" fill="#f8fafc"/>
+      <circle cx="642.7" cy="274.9" r="7" fill="#0891b2"/>
+      <text x="630.7" y="264.9" font-size="14" font-weight="500" text-anchor="end" fill="#0f172a">Behavior therapy</text>
+    </g>
+    <g class="fade" style="animation-delay:0.90s">
+      <circle cx="681.8" cy="171.9" r="12" fill="#f8fafc"/>
+      <circle cx="681.8" cy="171.9" r="9" fill="#0891b2"/>
+      <text x="695.8" y="176.9" font-size="14" font-weight="700" text-anchor="start" fill="#0f172a">CBT</text>
+    </g>
+    <g class="fade" style="animation-delay:0.95s">
+      <circle cx="697.5" cy="460.8" r="10" fill="#f8fafc"/>
+      <circle cx="697.5" cy="460.8" r="7" fill="#94a3b8"/>
+      <text x="709.5" y="474.8" font-size="14" font-weight="500" text-anchor="start" fill="#334155">Reality</text>
+    </g>
+    <g class="fade" style="animation-delay:1.00s">
+      <circle cx="799.3" cy="528.3" r="10" fill="#f8fafc"/>
+      <circle cx="799.3" cy="528.3" r="7" fill="#94a3b8"/>
+      <text x="811.3" y="544.3" font-size="14" font-weight="500" text-anchor="start" fill="#334155">Bowen</text>
+    </g>
+    <g class="fade" style="animation-delay:1.05s">
+      <circle cx="838.5" cy="288.5" r="10" fill="#f8fafc"/>
+      <circle cx="838.5" cy="288.5" r="7" fill="#0891b2"/>
+      <text x="850.5" y="280.5" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">Motivational interviewing</text>
+    </g>
+    <g class="fade" style="animation-delay:1.10s">
+      <circle cx="846.3" cy="388.5" r="10" fill="#f8fafc"/>
+      <circle cx="846.3" cy="388.5" r="7" fill="#9333ea"/>
+      <text x="858.3" y="402.5" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">Interpersonal</text>
+    </g>
+    <g class="fade" style="animation-delay:1.15s">
+      <circle cx="862.0" cy="417.0" r="10" fill="#f8fafc"/>
+      <circle cx="862.0" cy="417.0" r="7" fill="#9333ea"/>
+      <text x="850.0" y="422.0" font-size="14" font-weight="500" text-anchor="end" fill="#0f172a">Solution-focused</text>
+    </g>
+    <g class="fade" style="animation-delay:1.20s">
+      <circle cx="877.7" cy="461.0" r="10" fill="#f8fafc"/>
+      <circle cx="877.7" cy="461.0" r="7" fill="#94a3b8"/>
+      <text x="889.7" y="479.0" font-size="14" font-weight="500" text-anchor="start" fill="#334155">Emotion-focused</text>
+    </g>
+    <g class="fade" style="animation-delay:1.25s">
+      <circle cx="885.5" cy="376.0" r="10" fill="#f8fafc"/>
+      <circle cx="885.5" cy="376.0" r="7" fill="#0891b2"/>
+      <text x="873.5" y="368.0" font-size="14" font-weight="500" text-anchor="end" fill="#0f172a">EMDR</text>
+    </g>
+    <g class="fade" style="animation-delay:1.30s">
+      <circle cx="893.3" cy="458.7" r="10" fill="#f8fafc"/>
+      <circle cx="893.3" cy="458.7" r="7" fill="#9333ea"/>
+      <text x="905.3" y="452.7" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">Narrative</text>
+    </g>
+    <g class="fade" style="animation-delay:1.35s">
+      <circle cx="893.3" cy="431.6" r="10" fill="#f8fafc"/>
+      <circle cx="893.3" cy="431.6" r="7" fill="#9333ea"/>
+      <text x="905.3" y="436.6" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">Schema</text>
+    </g>
+    <g class="fade" style="animation-delay:1.40s">
+      <circle cx="916.8" cy="365.8" r="10" fill="#f8fafc"/>
+      <circle cx="916.8" cy="365.8" r="7" fill="#0891b2"/>
+      <text x="928.8" y="359.8" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">DBT</text>
+    </g>
+    <g class="fade" style="animation-delay:1.45s">
+      <circle cx="963.8" cy="337.8" r="10" fill="#f8fafc"/>
+      <circle cx="963.8" cy="337.8" r="7" fill="#0891b2"/>
+      <text x="975.8" y="333.8" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">ACT</text>
+    </g>
+    <g class="fade" style="animation-delay:1.50s">
+      <circle cx="987.3" cy="391.5" r="10" fill="#f8fafc"/>
+      <circle cx="987.3" cy="391.5" r="7" fill="#9333ea"/>
+      <text x="999.3" y="395.5" font-size="14" font-weight="500" text-anchor="start" fill="#0f172a">MBCT</text>
+    </g>
+    <circle cx="56" cy="592" r="6" fill="#0891b2"/><text x="68" y="596" font-size="13" fill="#334155">Most researched</text>
+    <circle cx="206.0" cy="592" r="6" fill="#9333ea"/><text x="218.0" y="596" font-size="13" fill="#334155">Middle</text>
+    <circle cx="291.2" cy="592" r="6" fill="#94a3b8"/><text x="303.2" y="596" font-size="13" fill="#334155">Least researched</text>
+    <text x="1144" y="596" font-size="12.5" text-anchor="end" fill="#64748b">Rank correlation, founding year vs. publications: ρ = 0.23 · PubMed title/abstract, pulled 2026-12-11</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="639" rx="18" fill="none" stroke="#cbd5e1"/>
+</svg>

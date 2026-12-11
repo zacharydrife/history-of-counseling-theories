@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-labelledby="kpi-t kpi-d">
+  <title id="kpi-t">Key figures</title>
+  <desc id="kpi-d">9,726 randomized trials of CBT, 5.5 times the next theory. 6 or fewer trials each for Jungian, Adlerian, Gestalt, and Bowen therapy. CBT versus other psychotherapies for depression: g = 0.06.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="200" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.2s cubic-bezier(.2,.7,.2,1) both; }
+    .fade { animation: fade .8s ease-out both; }
+    .draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: draw 1.6s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    @keyframes fade { from { opacity: 0; } }
+    @keyframes draw { from { stroke-dashoffset: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="200" fill="url(#bg)"/>
+    <g class="fade" style="animation-delay:0.15s">
+      <rect x="24.0" y="24" width="370.7" height="152" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="24.0" y="24" width="4" height="152" rx="2" fill="#0891b2"/>
+      <text x="50.0" y="88" font-size="38" font-weight="700" fill="#0f172a">9,726</text>
+      <text x="52.0" y="124" font-size="15" fill="#334155">randomized trials of CBT</text>
+      <text x="52.0" y="146" font-size="14" fill="#475569">5.5× as many as any other theory</text>
+    </g>
+    <g class="fade" style="animation-delay:0.30s">
+      <rect x="414.7" y="24" width="370.7" height="152" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="414.7" y="24" width="4" height="152" rx="2" fill="#94a3b8"/>
+      <text x="440.7" y="88" font-size="38" font-weight="700" fill="#0f172a">6 or fewer</text>
+      <text x="442.7" y="124" font-size="15" fill="#334155">trials each for Jungian, Adlerian,</text>
+      <text x="442.7" y="146" font-size="14" fill="#475569">Gestalt, and Bowen therapy</text>
+    </g>
+    <g class="fade" style="animation-delay:0.45s">
+      <rect x="805.3" y="24" width="370.7" height="152" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="805.3" y="24" width="4" height="152" rx="2" fill="#9333ea"/>
+      <text x="831.3" y="88" font-size="38" font-weight="700" fill="#0f172a">g = 0.06</text>
+      <text x="833.3" y="124" font-size="15" fill="#334155">CBT vs. other psychotherapies</text>
+      <text x="833.3" y="146" font-size="14" fill="#475569">for depression (95% CI 0.00 to 0.12)</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="199" rx="18" fill="none" stroke="#cbd5e1"/>
+</svg>
